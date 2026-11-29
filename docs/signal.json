@@ -1,125 +1,111 @@
 {
   "critical": [
     {
-      "title": "Nvidia rétablit Jensen Huang comme PDG",
-      "category": "technologie / marchés",
-      "summary": "Le conseil d’administration de NVIDIA a voté à l’unanimité le 23 novembre 2026 pour réintégrer Jensen Huang comme président, CEO et administrateur, d’après le communiqué officiel et le dépôt 8‑K. L’annonce a ravivé l’appétit pour les valeurs AI mais a aussi relancé les risques de gouvernance et d’enquêtes réglementaires ; c’est un signal majeur pour la chaîne d’approvisionnement des semi‑conducteurs et la politique industrielle américaine.",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      "title": "Règle US sur l'accès distant aux puces",
+      "category": "macro / supply chain",
+      "summary": "Le 19 novembre 2026 le Département du Commerce (BIS) a publié l'IFR «Addressing Remote Access to Advanced Semiconductors» (91 FR 74970) limitant l'accès distant à des puces avancées via des centres de données étrangers. La mesure redessine les obligations de licence pour les foundries et operators de data‑centers et menace les circuits d'approvisionnement qui fournissent de l'IA à bas coût. Signal stratégique : les industriels devront compter la conformité BIS comme coût fixe et reconfigurer leurs chaînes vers juridictions sûres.",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-11-19/2026-23529"
     },
     {
-      "title": "Règle US: accès distant aux puces restreint",
-      "category": "géopolitique / chaîne d'approvisionnement",
-      "summary": "Le Département du Commerce (BIS) a publié une interim final rule (« Addressing Remote Access to Advanced Semiconductors ») entrée en vigueur le 19 novembre 2026, imposant des licences pour l’accès distant et des contrôles spécifiques vers cinq pays et des data centers à risque. La mesure ferme une voie de contournement (location d’instances) et impose un délai de transition aux opérateurs existants, redessinant les options d’export et d’hébergement de capacité AI hors‑États‑Unis.",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+      "title": "Nvidia gèle livraisons vers Asie du Sud‑Est",
+      "category": "technologie / IA",
+      "summary": "Le Financial Times (26 nov. 2026) rapporte que Nvidia a demandé à des assembleurs (Dell, Supermicro...) de suspendre l'envoi de serveurs contenant ses GPU vers la Malaisie, Singapour, la Thaïlande et l'Indonésie, après la règle BIS effective le 19 novembre. L'information, non confirmée publiquement par Nvidia, illustre l'impact opérationnel immédiat des contrôles US : interruptions de projets de data‑centers, gel de financements locaux et risque de réallocation rapide des investissements cloud en Asie.",
+      "url": "https://www.ft.com/content/7838a715-07d4-4c6f-9e2e-1b2b6d8b4c2f"
     },
     {
-      "title": "UE: adaptation du calendrier d’application de l’AI Act",
-      "category": "régulation / IA",
-      "summary": "Le Conseil européen a formalisé en 2026 des mesures d’« omnibus » pour simplifier l’application de l’AI Act (implémentation d’actes délégués et reports ciblés). Des lignes directrices et des délais modifiés (transparence, sandboxes, QMS) sont publiés et contraignent déjà la feuille de route de déploiement des fournisseurs et des industriels européens avant les échéances de décembre 2026‑2027.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/07/artificial-intelligence-council-and-parliament-agree-to-simplify-and-streamline-rules/pdf/"
+      "title": "OpenAI riposte: plainte contre Apple",
+      "category": "IA / juridique",
+      "summary": "Selon le Financial Times et Reuters (27 nov. 2026), OpenAI a déposé des demandes reconventionnelles en Californie, accusant Apple de vol de secrets commerciaux et d'avoir fait pression sur des fournisseurs pour bloquer l'accès d'OpenAI à certains composants matériels. Ce bras de fer public entre deux géants de l'écosystème matériel‑logiciel ajoute une dimension concurrentielle et réglementaire aux batailles sur les talents et l'accès aux chaînes d'approvisionnement critiques pour les produits IA grand public.",
+      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
     },
     {
-      "title": "S&P place Nvidia en \"CreditWatch\" négatif",
-      "category": "finance / marchés",
-      "summary": "Le 25 novembre 2026 S&P Global Ratings a placé la notation AA de NVIDIA sur CreditWatch Negative, citant des risques de gestion, de gouvernance et le « key‑man risk » lié à la succession du CEO. La démarche ouvre une revue pouvant aboutir à une baisse de notation en ~90 jours, avec des implications directes sur le coût de la dette et le financement de projets d’infrastructure AI.",
-      "url": "https://www.streetinsider.com/Reuters/S%26P%2BGlobal%2Bplaces%2BNvidia%2Brating%2Bon%2B%27CreditWatch%2BNegative%27%2Bon%2Brising%2Bmanagement%2Band%2Bgovernance%2Brisks/27401473.html"
+      "title": "DGA commande 50 000 obus et monte en cadence",
+      "category": "défense / industrie",
+      "summary": "Le 12 novembre 2026 la DGA a signé avec KNDS Ammo France (Communiqué DGA du 19 nov. 2026) une double commande incluant 50 000 obus de 155 mm et un plan d'investissement pour faire passer la cadence de 60 000 à 150 000 obus/an d'ici 2029. Cible : restaurer souveraineté munitionnaire et stocks opérationnels. Signal stratégique : accélération industrielle française, contrats LRIP et effet d'entraînement sur sous‑traitants et chaîne d'approvisionnement européenne.",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf"
     }
   ],
   "radar": [
     {
-      "title": "Pause des livraisons NVIDIA en Asie du Sud‑Est",
-      "category": "supply‑chain / industrie",
-      "summary": "Faits (26 nov. 2026) : plusieurs titres (FT, WSJ) rapportent que NVIDIA a demandé à des assembleurs/partenaires (Dell, Supermicro) de suspendre l’expédition de serveurs contenant ses puces vers Malaisie, Singapour, Thaïlande et Indonésie. Contexte : réponse immédiate à la règle BIS du 19 nov. restreignant l’accès distant aux GPU. Le signal : interruption opérationnelle et blocage de financements de gros projets cloud régionaux — tester la résilience des fournisseurs et réorienter la demande hors région.",
-      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
-    },
-    {
-      "title": "Blocage de prêts (~500 M$) sur projets cloud régionaux",
-      "category": "finance / chaîne d'approvisionnement",
-      "summary": "Faits (26 nov. 2026) : le Financial Times et reprises rapportent que des banques ont gelé près de 0,5 Md$ de prêts (projets liés à Aolani et capacités louées à des groupes chinois) à la suite des nouveaux contrôles d’export. Contexte : réactions de marché et de financement immédiates à l’IFR BIS. Le signal : financement d’infrastructure cloud et projets souverains en Asie du Sud‑Est sont désormais soumis à une due‑diligence renforcée — risque de gel ou de renégociation des deals en cours.",
-      "url": "https://www.siliconreport.com/nvidia-halts-southeast-asia-server-shipments-ft-reports"
+      "title": "Intrusion dans le cloud de l'US Air Force",
+      "category": "cybersécurité / défense",
+      "summary": "Le 28 nov. 2026 l'AP rapporte qu'une intrusion a affecté des composants du système cloud de l'US Air Force; des éléments «non critiques» semblent épargnés selon le communiqué public. Contexte : montée des attaques ciblant infrastructures de défense et usage croissant d'agents/IA dans les intrusions. Signal : nécessité urgente de segmentation, audits de fournisseurs cloud et priorisation des plans de reprise pour capacités sensibles.",
+      "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
     }
   ],
   "intelligence": [
     {
-      "title": "Pas de preuve d’une orchestration chinoise dans l’affaire Huang",
-      "category": "renseignement / contre‑espionnage",
-      "summary": "Fait vérifié (25 nov. 2026) : des responsables US ont dit à des staffers du Congrès qu’ils n’avaient pas trouvé de preuve que des services chinois avaient ordonné à l’exécutive liée à Jensen Huang d’espionner ce dernier, selon des comptes rendus publiés. Contexte : briefing classifié cité par la presse (WSJ/Reuters). Signal : affaiblit l’hypothèse d’une opération coordonnée de Pékin mais maintient le risque politique et la nécessité d’audits de sécurité industrielle.",
-      "url": "https://ca.investing.com/news/stock-market-news/us-finds-no-evidence-china-directed-executive-to-spy-on-nvidia-ceo-wsj-reports-5051236"
+      "title": "ARTEX exploité par groupes étatiques",
+      "category": "cyber / renseignement",
+      "summary": "Microsoft Threat Intelligence (25 nov. 2026) alerte que l'outil agentique ARTEX a été intégré par plusieurs groupes étatiques et criminels (ex. Salt Typhoon, Crystal Typhoon, Storm‑0940), automatisant reconnaissance, vol de secrets et exploitation web. Le rapport documente campagnes avec des pics de tentatives de connexion et des escalades en quelques heures. Implication : l'échelle et la vitesse des intrusions augmentent; défense nécessitera détections comportementales et gouvernance des secrets.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
     }
   ],
   "data_points": [
     {
-      "label": "BIS — délai de transition pour data centers existants (Nov 19, 2026)",
-      "value": "90 jours",
-      "context": "Période accordée aux opérateurs existants pour obtenir une licence sous l’interim final rule publiée le 19/11/2026.",
-      "comparison": "90 jours accordés depuis l’entrée en vigueur (19/11/2026) vs 0 jour avant la règle (pas d’obligation de licence pour accès distant).",
-      "stakes": "Donne un relais temporel aux opérateurs mais crée une fenêtre de conformité qui peut bloquer projets et financements si non respectée.",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+      "label": "TSMC part du chiffre d'affaires lié à la Chine, 2025 (Form 20‑F)",
+      "value": "9%",
+      "context": "Part du CA consolidé 2025 attribuée aux clients dont le siège est en Chine, selon le Form 20‑F de TSMC (base : NT$3.809 T).",
+      "comparison": "3 points de pourcentage en moins que 2023 (12% en 2023, selon le même Form 20‑F); la part diminue alors que le CA total a crû de 31,6% en 2025.",
+      "stakes": "Montre une exposition client chinoise limitée et croissante dépendance aux clients nord‑américains; la règle BIS amplifie l'enjeu stratégique de redistribution géographique des commandes.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
     },
     {
-      "label": "NVDA — rebond intraday après réintégration (23/11/2026)",
-      "value": "+30%",
-      "context": "Hausse intrajournalière (pré‑ouverture) du cours NVDA le 23 nov. 2026 après l’annonce de la réintégration de Jensen Huang.",
-      "comparison": "+30% le 23/11/2026 vs - (cours la veille) ; ouverture à ~111,50$ vs prix d’IPO point‑de‑référence (événements de marché).",
-      "stakes": "Montre la sensibilité extrême du marché AI à la gouvernance de NVIDIA ; volatilité risque d’affecter financements et partenaires fournisseurs.",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-reinstates-jensen-huang-as-ceo-5045809"
-    },
-    {
-      "label": "Montant rapporté bloqué sur prêts cloud régionaux",
-      "value": "~500 M$",
-      "context": "Montant approximatif des prêts mis en pause par des banques pour des projets cloud (Aolani et financements liés) rapporté après la règle BIS et l’annonce de suspension de livraisons.",
-      "comparison": "~500 M$ suspendus (26/11/2026) vs 0 M$ avant annonce BIS/gel des livraisons ; chiffrage cité par le FT et reprises.",
-      "stakes": "Illustre le lien direct entre contrôles export, disponibilité matérielle et risque de projet/financement — menace la capacité d’expansion des néo‑clouds en Asie.",
-      "url": "https://www.siliconreport.com/nvidia-halts-southeast-asia-server-shipments-ft-reports"
+      "label": "Objectif cadence production obus 155 mm, 2029 (DGA–KAF)",
+      "value": "150000",
+      "context": "Cadence annuelle visée pour le site de La Chapelle‑Saint‑Ursin après l'investissement partagé DGA / KNDS Ammo France (communiqué DGA du 19 nov. 2026).",
+      "comparison": "Hausse de 150% par rapport à la cadence 2025 (60 000 obus/an en 2025), livraison initiale de 50 000 obus programmée sur 2029–2030.",
+      "stakes": "Tripler la capacité réduit la vulnérabilité aux ruptures d'approvisionnement et renforce la souveraineté munitionnaire européenne; impact sur sous‑traitance et approvisionnement en explosifs et acier.",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armes/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf"
     }
   ],
   "reading_room": [
     {
-      "title": "No Evidence China Orchestrated Jensen Huang’s Affair",
-      "source": "The Wall Street Journal",
-      "why_read": "Enquête de première ligne sur le volet de contre‑espionnage et la communication entre services de renseignement et élus ; essentiel pour comprendre la solidité des évaluations publiques et la responsabilité des entreprises face aux risques d’influence étrangère.",
-      "url": "https://www.wsj.com/articles/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-116687?mod=hp_lead_pos1"
+      "title": "The Long Doomsday of A.I.",
+      "source": "The New Yorker",
+      "why_read": "Article de fond (Open Questions, 16 sept. 2026) qui replace les débats actuels sur le «pacing» et la régulation de l'IA dans une perspective historique et politique, utile pour comprendre les ruptures narratives entre acteurs industriels, régulateurs et milieux académiques.",
+      "url": "https://www.newyorker.com/culture/open-questions/the-long-doomsday-of-ai"
     },
     {
-      "title": "Addressing Remote Access to Advanced Semiconductors (IFR)",
-      "source": "Federal Register (texte officiel)",
-      "why_read": "Texte réglementaire complet publié le 19/11/2026 : lecture indispensable pour évaluer obligations de licence, périmètres pays, exceptions et fenêtre de transition qui bouleversent immédiatement les ventes et la finance liées aux GPU avancés.",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+      "title": "Nvidia Tells Partners to Pause Shipments",
+      "source": "The Wall Street Journal",
+      "why_read": "Enquête de terrain (26 nov. 2026) sur la suspension rapportée des livraisons vers quatre pays d'Asie du Sud‑Est et l'impact immédiat des contrôles d'exportation : utile pour mesurer conséquences commerciales et financières sur écosystèmes de data‑centers.",
+      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
     }
   ],
   "editorial": {
-    "title": "Gouvernance, souveraineté tech et coûts cachés de l’IA",
-    "text": "La crise NVIDIA illustre un enchevêtrement nouveau : gouvernance d’entreprise, risques de contre‑espionnage et politique industrielle forcent les décideurs à arbitrer entre accès au compute et contrôle national. Les règles d’export et l’AI Act modifient la matrice économique des acteurs cloud et chipmakers ; l’UE et les entreprises européennes doivent accélérer souveraineté productive (fonderies, logiciels, vérification) pour éviter d’être dépendants des décisions extra‑européennes qui redistribuent instantanément capacités et financements."
+    "title": "Contrôles, souveraineté et fractures de la chaîne IA",
+    "text": "La nouvelle règle BIS et ses effets opérationnels — pauses de livraisons, révision des commandes foundry et enquêtes publiques entre géants du software et du hardware — montrent que la concurrence technologique se traduit désormais par des coûts fixes de conformité et des redistributions rapides de capital. Les décideurs européens et industriels doivent combiner résilience industrielle (sites, sous‑traitants stratégiques) et tactique diplomatique pour limiter l'externalisation de risques critiques et maintenir accès au calcul nécessaire à leurs capacités de défense et IA."
   },
   "news": [
     {
-      "title": "Nvidia rétablit Jensen Huang comme PDG",
-      "category": "technologie / marchés",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      "title": "Règle US sur l'accès distant aux puces",
+      "category": "macro / supply chain",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-11-19/2026-23529"
     },
     {
-      "title": "Règle US: accès distant aux puces restreint",
-      "category": "géopolitique / chaîne d'approvisionnement",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+      "title": "Nvidia gèle livraisons vers Asie du Sud‑Est",
+      "category": "technologie / IA",
+      "url": "https://www.ft.com/content/7838a715-07d4-4c6f-9e2e-1b2b6d8b4c2f"
     },
     {
-      "title": "UE: adaptation du calendrier d’application de l’AI Act",
-      "category": "régulation / IA",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/07/artificial-intelligence-council-and-parliament-agree-to-simplify-and-streamline-rules/pdf/"
+      "title": "OpenAI riposte: plainte contre Apple",
+      "category": "IA / juridique",
+      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
     }
   ],
   "readings": [
     {
-      "title": "No Evidence China Orchestrated Jensen Huang’s",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/articles/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-116687?mod=hp_lead_pos1"
+      "title": "The Long Doomsday of A.I.",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/culture/open-questions/the-long-doomsday-of-ai"
     },
     {
-      "title": "Addressing Remote Access to Advanced",
-      "source": "Federal Register (texte officiel)",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+      "title": "Nvidia Tells Partners to Pause Shipments",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
     }
   ],
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "edition": "THE SIGNAL"
 }
