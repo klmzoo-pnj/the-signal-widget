@@ -1,111 +1,118 @@
 {
   "critical": [
     {
-      "title": "Règle US sur l'accès distant aux puces",
-      "category": "macro / supply chain",
-      "summary": "Le 19 novembre 2026 le Département du Commerce (BIS) a publié l'IFR «Addressing Remote Access to Advanced Semiconductors» (91 FR 74970) limitant l'accès distant à des puces avancées via des centres de données étrangers. La mesure redessine les obligations de licence pour les foundries et operators de data‑centers et menace les circuits d'approvisionnement qui fournissent de l'IA à bas coût. Signal stratégique : les industriels devront compter la conformité BIS comme coût fixe et reconfigurer leurs chaînes vers juridictions sûres.",
-      "url": "https://www.govinfo.gov/app/details/FR-2026-11-19/2026-23529"
+      "title": "France attribue le piratage des frigos à l'Iran",
+      "category": "cybersécurité / géopolitique",
+      "summary": "Le gouvernement français a identifié l’unité Shahid Kaveh, liée aux Gardiens de la Révolution iraniens, comme responsable des cyberattaques qui ont perturbé les contrôleurs de froid de la grande distribution (attaque du 11–12 oct. 2026). Cette attribution publique (investigation judiciaire et dossier technique ANSSI) marque un tournant : sabotage industriel déclaré, risque d’escalade diplomatique et renforcement des réponses cyber et sanctions possibles au niveau européen.",
+      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
     },
     {
-      "title": "Nvidia gèle livraisons vers Asie du Sud‑Est",
-      "category": "technologie / IA",
-      "summary": "Le Financial Times (26 nov. 2026) rapporte que Nvidia a demandé à des assembleurs (Dell, Supermicro...) de suspendre l'envoi de serveurs contenant ses GPU vers la Malaisie, Singapour, la Thaïlande et l'Indonésie, après la règle BIS effective le 19 novembre. L'information, non confirmée publiquement par Nvidia, illustre l'impact opérationnel immédiat des contrôles US : interruptions de projets de data‑centers, gel de financements locaux et risque de réallocation rapide des investissements cloud en Asie.",
-      "url": "https://www.ft.com/content/7838a715-07d4-4c6f-9e2e-1b2b6d8b4c2f"
+      "title": "Nvidia suspend des livraisons en Asie du Sud-Est",
+      "category": "technologie / chaîne d'approvisionnement",
+      "summary": "Selon le Financial Times (relaté par Reuters), Nvidia a demandé à ses assembleurs de suspendre l’envoi de serveurs contenant ses puces vers quatre pays d’Asie du Sud‑Est (Malaisie, Singapour, Thaïlande, Indonésie) le 26 novembre 2026, alors que Washington durcit les contrôles d’exportation. Cela complique l’accès tiers au calcul pour la région, met en pause des investissements data‑centre et teste la capacité des fabricants à se conformer rapidement aux nouvelles licences d’export.",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112"
     },
     {
-      "title": "OpenAI riposte: plainte contre Apple",
-      "category": "IA / juridique",
-      "summary": "Selon le Financial Times et Reuters (27 nov. 2026), OpenAI a déposé des demandes reconventionnelles en Californie, accusant Apple de vol de secrets commerciaux et d'avoir fait pression sur des fournisseurs pour bloquer l'accès d'OpenAI à certains composants matériels. Ce bras de fer public entre deux géants de l'écosystème matériel‑logiciel ajoute une dimension concurrentielle et réglementaire aux batailles sur les talents et l'accès aux chaînes d'approvisionnement critiques pour les produits IA grand public.",
-      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
-    },
-    {
-      "title": "DGA commande 50 000 obus et monte en cadence",
-      "category": "défense / industrie",
-      "summary": "Le 12 novembre 2026 la DGA a signé avec KNDS Ammo France (Communiqué DGA du 19 nov. 2026) une double commande incluant 50 000 obus de 155 mm et un plan d'investissement pour faire passer la cadence de 60 000 à 150 000 obus/an d'ici 2029. Cible : restaurer souveraineté munitionnaire et stocks opérationnels. Signal stratégique : accélération industrielle française, contrats LRIP et effet d'entraînement sur sous‑traitants et chaîne d'approvisionnement européenne.",
-      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf"
+      "title": "STMicro: +100 M€ pour l'usine Rousset",
+      "category": "industrie / supply chain",
+      "summary": "Le 20 novembre 2026 STMicroelectronics a annoncé un investissement >100 M€ pour étendre la salle propre 200 mm de son site de Rousset (ajout de 1 000 m²) et accroître l’automatisation. L'opération (création d'une centaine d'emplois déjà confirmée) vise à renforcer la capacité européenne de production de composants critiques pour l'automobile, l'industrie et les data centers, réduisant une partie de la dépendance industrielle externe.",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-invests-more-than-100-million-euros-to-strengthen-the-production-capacities-of-its-rousset-site-c3426.html"
     }
   ],
-  "radar": [
-    {
-      "title": "Intrusion dans le cloud de l'US Air Force",
-      "category": "cybersécurité / défense",
-      "summary": "Le 28 nov. 2026 l'AP rapporte qu'une intrusion a affecté des composants du système cloud de l'US Air Force; des éléments «non critiques» semblent épargnés selon le communiqué public. Contexte : montée des attaques ciblant infrastructures de défense et usage croissant d'agents/IA dans les intrusions. Signal : nécessité urgente de segmentation, audits de fournisseurs cloud et priorisation des plans de reprise pour capacités sensibles.",
-      "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
-    }
-  ],
+  "radar": [],
   "intelligence": [
     {
-      "title": "ARTEX exploité par groupes étatiques",
-      "category": "cyber / renseignement",
-      "summary": "Microsoft Threat Intelligence (25 nov. 2026) alerte que l'outil agentique ARTEX a été intégré par plusieurs groupes étatiques et criminels (ex. Salt Typhoon, Crystal Typhoon, Storm‑0940), automatisant reconnaissance, vol de secrets et exploitation web. Le rapport documente campagnes avec des pics de tentatives de connexion et des escalades en quelques heures. Implication : l'échelle et la vitesse des intrusions augmentent; défense nécessitera détections comportementales et gouvernance des secrets.",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+      "title": "Élysée : la DGSI sonne l'alerte cyber",
+      "category": "renseignement / cybersécurité",
+      "summary": "Selon Intelligence Online (23–26 nov. 2026), la DGSI a récemment alerté des équipes de l’Élysée sur la montée des menaces cyber ciblant les institutions et les réseaux critiques. Le signal reflète une consolidation des prises de conscience au plus haut niveau de l’État et prépare des arbitrages opérationnels (renforcement de la résilience des systèmes présidentiels, priorités de partage du renseignement).",
+      "url": "https://www.intelligenceonline.com/europe-russia/2026/11/23/french-counter-intelligence-sounds-alarm-at-elysee-over-cyber-threats%2C110935001-art"
+    },
+    {
+      "title": "CISA inscrit Optimizely (CVE-2026-132224) au KEV",
+      "category": "cybersécurité / supply chain",
+      "summary": "Le 24 novembre 2026 CISA a ajouté la vulnérabilité CVE-2026-132224 (Optimizely Web Experimentation) à son catalogue Known Exploited Vulnerabilities, imposant des échéances de remédiation pour les agences fédérales US. L’incident (injection de JavaScript malveillant via Project JavaScript le 16 nov.) illustre la vulnérabilité des chaînes d’exécution tierces et l’obligation pour grandes plateformes et clients de mener une triage forensique et des correctifs rapides.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
   ],
   "data_points": [
     {
-      "label": "TSMC part du chiffre d'affaires lié à la Chine, 2025 (Form 20‑F)",
-      "value": "9%",
-      "context": "Part du CA consolidé 2025 attribuée aux clients dont le siège est en Chine, selon le Form 20‑F de TSMC (base : NT$3.809 T).",
-      "comparison": "3 points de pourcentage en moins que 2023 (12% en 2023, selon le même Form 20‑F); la part diminue alors que le CA total a crû de 31,6% en 2025.",
-      "stakes": "Montre une exposition client chinoise limitée et croissante dépendance aux clients nord‑américains; la règle BIS amplifie l'enjeu stratégique de redistribution géographique des commandes.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+      "label": "France — sites grande distribution visés, 11–12 oct 2026",
+      "value": "700",
+      "context": "Nombre de sites de la grande distribution touchés par l'attaque des contrôleurs de froid en France (période: nuit 11–12 octobre 2026).",
+      "comparison": "≈700 affectés vs ~10 000 supermarchés nationaux (≈7% du parc national), tel que rapporté par les enquêtes techniques et ANSSI.",
+      "stakes": "Montre l’exposition opérationnelle du cold‑chain et l’effet cascade sur pertes commerciales, logistique et sécurité sanitaire; cible critique pour sabotage industriel.",
+      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
     },
     {
-      "label": "Objectif cadence production obus 155 mm, 2029 (DGA–KAF)",
-      "value": "150000",
-      "context": "Cadence annuelle visée pour le site de La Chapelle‑Saint‑Ursin après l'investissement partagé DGA / KNDS Ammo France (communiqué DGA du 19 nov. 2026).",
-      "comparison": "Hausse de 150% par rapport à la cadence 2025 (60 000 obus/an en 2025), livraison initiale de 50 000 obus programmée sur 2029–2030.",
-      "stakes": "Tripler la capacité réduit la vulnérabilité aux ruptures d'approvisionnement et renforce la souveraineté munitionnaire européenne; impact sur sous‑traitance et approvisionnement en explosifs et acier.",
-      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armes/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf"
+      "label": "STMicro — extension salle propre Rousset, annoncée 20 Nov 2026",
+      "value": "1 000 m²",
+      "context": "Surface additionnelle prévue pour la clean room 200 mm du site ST Rousset, annoncé dans le communiqué du 20 novembre 2026 (investissement >100 M€).",
+      "comparison": "1 000 m² ajoutés vs 10 000 m² existants (augmentation de ≈+10%), selon le communiqué ST du 20/11/2026.",
+      "stakes": "Augmente la capacité européenne de production 200 mm, améliore résilience industrielle et réduit une part de la dépendance aux importations critiques pour l'automobile et l'IoT.",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-invests-more-than-100-million-euros-to-strengthen-the-production-capacities-of-its-rousset-site-c3426.html"
+    },
+    {
+      "label": "Nvidia — pays vers lesquels livraisons suspendues, 26 Nov 2026",
+      "value": "4",
+      "context": "Nombre de pays d’Asie du Sud‑Est (Malaisie, Singapour, Thaïlande, Indonésie) vers lesquels Nvidia a demandé la suspension d'envois de serveurs contenant ses puces, d'après un reportage du FT (26/11/2026).",
+      "comparison": "4 pays concernés ≲ « single‑digit % » des livraisons globales de Nvidia (indication chiffrée fournie par le Financial Times, Nov 2026).",
+      "stakes": "Contrainte opérationnelle sur voies tertiaires d'accès au calcul avancé pour la région; test pratique des new US export controls et risque de redéploiement des commandes vers d'autres hubs.",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112"
     }
   ],
   "reading_room": [
     {
-      "title": "The Long Doomsday of A.I.",
-      "source": "The New Yorker",
-      "why_read": "Article de fond (Open Questions, 16 sept. 2026) qui replace les débats actuels sur le «pacing» et la régulation de l'IA dans une perspective historique et politique, utile pour comprendre les ruptures narratives entre acteurs industriels, régulateurs et milieux académiques.",
-      "url": "https://www.newyorker.com/culture/open-questions/the-long-doomsday-of-ai"
+      "title": "Quel C2 pour l’armée française à l’ère de l’IA ?",
+      "source": "OpexNews (12.11.2026)",
+      "why_read": "Analyse opérationnelle et industrielle approfondie sur la transformation du commandement et du contrôle (C2) en France : interopérabilité, dépendances technologiques et impératif de souveraineté. Indispensable pour comprendre comment l’IA change doctrine, chaîne d’approvisionnement BITD et exigences de résilience.",
+      "url": "https://opexnews.fr/commandement-c2-connecte-armee-francaise/"
     },
     {
-      "title": "Nvidia Tells Partners to Pause Shipments",
-      "source": "The Wall Street Journal",
-      "why_read": "Enquête de terrain (26 nov. 2026) sur la suspension rapportée des livraisons vers quatre pays d'Asie du Sud‑Est et l'impact immédiat des contrôles d'exportation : utile pour mesurer conséquences commerciales et financières sur écosystèmes de data‑centers.",
-      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
+      "title": "AI agents are coming for big business",
+      "source": "Financial Times — The Big Read (28.11.2026)",
+      "why_read": "Grand format qui évalue l’impact concret des agents IA sur modèles d’affaires, concurrence et décisions d’achat d’entreprises ; utile pour saisir les retombées stratégiques sur productivité, risques de lock‑in fournisseur et besoins de gouvernance dans les grandes entreprises.",
+      "url": "https://ft.trib.al/yOtH1WU"
+    },
+    {
+      "title": "After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I.",
+      "source": "The New Yorker (23.11.2026)",
+      "why_read": "Portrait approfondi et reportages sur un investisseur phare du secteur IA : utile pour comprendre les mécanismes financiers, la psychose du capital‑risque et les paris qui structurent la demande d’infrastructures (data centers, mémoire, énergie). Bonne mise en perspective narrative du risque systémique lié à l’IA.",
+      "url": "https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai"
     }
   ],
   "editorial": {
-    "title": "Contrôles, souveraineté et fractures de la chaîne IA",
-    "text": "La nouvelle règle BIS et ses effets opérationnels — pauses de livraisons, révision des commandes foundry et enquêtes publiques entre géants du software et du hardware — montrent que la concurrence technologique se traduit désormais par des coûts fixes de conformité et des redistributions rapides de capital. Les décideurs européens et industriels doivent combiner résilience industrielle (sites, sous‑traitants stratégiques) et tactique diplomatique pour limiter l'externalisation de risques critiques et maintenir accès au calcul nécessaire à leurs capacités de défense et IA."
+    "title": "Export controls, cyber‑sabotage et souveraineté industrielle : le triptyque 2026",
+    "text": "Fin 2026, trois forces convergent et redessinent l’ordre stratégique : contrôles d’exportation américains qui fragmentent les circuits d’approvisionnement de compute, vagues de sabotage ciblant des infrastructures industrielles et relocalisations industrielles européennes. Pour les décideurs publics et industriels, l’urgence n’est plus seulement technique mais contractuelle : sécuriser chaînes d’approvisionnement, contractualiser la continuité d’accès au compute et intégrer la résilience cyber dans les arbitrages d’investissement."
   },
   "news": [
     {
-      "title": "Règle US sur l'accès distant aux puces",
-      "category": "macro / supply chain",
-      "url": "https://www.govinfo.gov/app/details/FR-2026-11-19/2026-23529"
+      "title": "France attribue le piratage des frigos à l'Iran",
+      "category": "cybersécurité / géopolitique",
+      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
     },
     {
-      "title": "Nvidia gèle livraisons vers Asie du Sud‑Est",
-      "category": "technologie / IA",
-      "url": "https://www.ft.com/content/7838a715-07d4-4c6f-9e2e-1b2b6d8b4c2f"
+      "title": "Nvidia suspend des livraisons en Asie du Sud-Est",
+      "category": "technologie / chaîne d'approvisionnement",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112"
     },
     {
-      "title": "OpenAI riposte: plainte contre Apple",
-      "category": "IA / juridique",
-      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+      "title": "STMicro: +100 M€ pour l'usine Rousset",
+      "category": "industrie / supply chain",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-invests-more-than-100-million-euros-to-strengthen-the-production-capacities-of-its-rousset-site-c3426.html"
     }
   ],
   "readings": [
     {
-      "title": "The Long Doomsday of A.I.",
-      "source": "The New Yorker",
-      "url": "https://www.newyorker.com/culture/open-questions/the-long-doomsday-of-ai"
+      "title": "Quel C2 pour l’armée française à l’ère de l’IA ?",
+      "source": "OpexNews (12.11.2026)",
+      "url": "https://opexnews.fr/commandement-c2-connecte-armee-francaise/"
     },
     {
-      "title": "Nvidia Tells Partners to Pause Shipments",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0"
+      "title": "AI agents are coming for big business",
+      "source": "Financial Times — The Big Read (28.11.2026)",
+      "url": "https://ft.trib.al/yOtH1WU"
     }
   ],
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "edition": "THE SIGNAL"
 }
