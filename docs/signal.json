@@ -1,118 +1,101 @@
 {
   "critical": [
     {
-      "title": "France attribue le piratage des frigos à l'Iran",
-      "category": "cybersécurité / géopolitique",
-      "summary": "Le gouvernement français a identifié l’unité Shahid Kaveh, liée aux Gardiens de la Révolution iraniens, comme responsable des cyberattaques qui ont perturbé les contrôleurs de froid de la grande distribution (attaque du 11–12 oct. 2026). Cette attribution publique (investigation judiciaire et dossier technique ANSSI) marque un tournant : sabotage industriel déclaré, risque d’escalade diplomatique et renforcement des réponses cyber et sanctions possibles au niveau européen.",
-      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
+      "title": "Anthropic: découverte théorique en cryptographie",
+      "category": "cybersécurité / IA",
+      "summary": "Le 30‑31 novembre 2026 Anthropic a rendu public (communiqué et déclarations reprises par l’AP et la presse) qu’un de ses modèles a identifié une méthode théorique affectant des primitives de chiffrement post‑quantique (lattice‑based). Les auteurs précisent que l’attaque reste théorique et exige des ressources quantiques/TF massives. Importance : risque d’accélération des plans de migration vers le post‑quantum et pression sur régulateurs et opérateurs d’infrastructure.",
+      "url": "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596"
     },
     {
-      "title": "Nvidia suspend des livraisons en Asie du Sud-Est",
-      "category": "technologie / chaîne d'approvisionnement",
-      "summary": "Selon le Financial Times (relaté par Reuters), Nvidia a demandé à ses assembleurs de suspendre l’envoi de serveurs contenant ses puces vers quatre pays d’Asie du Sud‑Est (Malaisie, Singapour, Thaïlande, Indonésie) le 26 novembre 2026, alors que Washington durcit les contrôles d’exportation. Cela complique l’accès tiers au calcul pour la région, met en pause des investissements data‑centre et teste la capacité des fabricants à se conformer rapidement aux nouvelles licences d’export.",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112"
+      "title": "Attaques IA: cabinets d'incident débordés",
+      "category": "cybersécurité / marché",
+      "summary": "Enquête Reuters (30 novembre 2026) : 16 cabinets d’intervention constatent un bond des demandes d’assistance en octobre, beaucoup refusant des clients faute de capacité. Plusieurs groupes rapportent des hausses d’incidents de l’ordre de +30 % à +100 % en glissement annuel. Pourquoi cela compte : saturation de la réponse incident, tensions pour les assureurs cyber et risque d’externalités systémiques pour fournisseurs de cloud et opérateurs critiques.",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355"
     },
     {
-      "title": "STMicro: +100 M€ pour l'usine Rousset",
-      "category": "industrie / supply chain",
-      "summary": "Le 20 novembre 2026 STMicroelectronics a annoncé un investissement >100 M€ pour étendre la salle propre 200 mm de son site de Rousset (ajout de 1 000 m²) et accroître l’automatisation. L'opération (création d'une centaine d'emplois déjà confirmée) vise à renforcer la capacité européenne de production de composants critiques pour l'automobile, l'industrie et les data centers, réduisant une partie de la dépendance industrielle externe.",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-invests-more-than-100-million-euros-to-strengthen-the-production-capacities-of-its-rousset-site-c3426.html"
+      "title": "Nuvacore lève >200 M$ et vaut 2,2 Md$",
+      "category": "startups / semiconducteurs",
+      "summary": "Le 30 novembre 2026 Nuvacore (ex‑Nuvia, cofondée par d’anciens architectes CPU Apple) a finalisé une Série A supérieure à 200 M$, menée par Coatue avec participation stratégique d’Arm, portant la valorisation au‑dessus de 2,2 Md$. Enjeu : retour massif de capitaux sur les CPU généralistes pour inference/agents, rééquilibrant l’écosystème hardware dominé par GPU/TSMC et accélérant la course aux designs éco‑efficients pour centres de données IA.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
     }
   ],
-  "radar": [],
-  "intelligence": [
+  "radar": [
     {
-      "title": "Élysée : la DGSI sonne l'alerte cyber",
-      "category": "renseignement / cybersécurité",
-      "summary": "Selon Intelligence Online (23–26 nov. 2026), la DGSI a récemment alerté des équipes de l’Élysée sur la montée des menaces cyber ciblant les institutions et les réseaux critiques. Le signal reflète une consolidation des prises de conscience au plus haut niveau de l’État et prépare des arbitrages opérationnels (renforcement de la résilience des systèmes présidentiels, priorités de partage du renseignement).",
-      "url": "https://www.intelligenceonline.com/europe-russia/2026/11/23/french-counter-intelligence-sounds-alarm-at-elysee-over-cyber-threats%2C110935001-art"
+      "title": "Huang: auditions parlementaires et risque gouvernance",
+      "category": "gouvernance / export controls",
+      "summary": "Fait (1er–3 déc. 2026) : Jensen Huang (Nvidia) est attendu pour des interviews transcrites devant trois commissions de la Chambre puis pour une audition publique au Sénat. Contexte : réintégration surprise comme CEO et questions sur transferts de puces et liens présumés à des tiers asiatiques. Signal : calendrier de contrôle renforcé sur les chaines d’approvisionnement et risque de nouvelles contraintes d’export pour les fournisseurs de GPU.",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
     },
     {
-      "title": "CISA inscrit Optimizely (CVE-2026-132224) au KEV",
-      "category": "cybersécurité / supply chain",
-      "summary": "Le 24 novembre 2026 CISA a ajouté la vulnérabilité CVE-2026-132224 (Optimizely Web Experimentation) à son catalogue Known Exploited Vulnerabilities, imposant des échéances de remédiation pour les agences fédérales US. L’incident (injection de JavaScript malveillant via Project JavaScript le 16 nov.) illustre la vulnérabilité des chaînes d’exécution tierces et l’obligation pour grandes plateformes et clients de mener une triage forensique et des correctifs rapides.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "title": "Canada signale intrusion AI‑assistée dans réseaux publics",
+      "category": "cybersécurité / États",
+      "summary": "Fait (30 nov.–1 déc. 2026) : le gouvernement canadien a détecté une activité non autorisée impliquant des outils automatisés/IA et a temporairement mis hors ligne certains services d’exportation lors de correctifs. Contexte : s’inscrit dans la vague mondiale d’incidents IA‑assortis et renforce l’alerte des centres nationaux. Signal : administrations publiques doivent accélérer segmentation, patching et exercices d’interruption planifiée face à attaques automatisées.",
+      "url": "https://apnews.com/article/6414f4539cba0da4da2fa724f6e36a37"
     }
   ],
+  "intelligence": [],
   "data_points": [
     {
-      "label": "France — sites grande distribution visés, 11–12 oct 2026",
-      "value": "700",
-      "context": "Nombre de sites de la grande distribution touchés par l'attaque des contrôleurs de froid en France (période: nuit 11–12 octobre 2026).",
-      "comparison": "≈700 affectés vs ~10 000 supermarchés nationaux (≈7% du parc national), tel que rapporté par les enquêtes techniques et ANSSI.",
-      "stakes": "Montre l’exposition opérationnelle du cold‑chain et l’effet cascade sur pertes commerciales, logistique et sécurité sanitaire; cible critique pour sabotage industriel.",
-      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
+      "label": "Hausse d’incidents signalés, octobre 2026 (Reuters)",
+      "value": "+30–100%",
+      "context": "Enquête Reuters auprès de 16 firmes d’IR et fournisseurs cloud, période : octobre 2026, échantillon international.",
+      "comparison": "Augmentation comparée à octobre 2025 et/ou au reste de 2026; plusieurs sociétés citent triplement des demandes vs année précédente (ex. Wiz 3×).",
+      "stakes": "Montre la pression immédiate sur la capacité de réponse, la tarification des assurances cyber et l’exigence d’investissements publics en résilience.",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355"
     },
     {
-      "label": "STMicro — extension salle propre Rousset, annoncée 20 Nov 2026",
-      "value": "1 000 m²",
-      "context": "Surface additionnelle prévue pour la clean room 200 mm du site ST Rousset, annoncé dans le communiqué du 20 novembre 2026 (investissement >100 M€).",
-      "comparison": "1 000 m² ajoutés vs 10 000 m² existants (augmentation de ≈+10%), selon le communiqué ST du 20/11/2026.",
-      "stakes": "Augmente la capacité européenne de production 200 mm, améliore résilience industrielle et réduit une part de la dépendance aux importations critiques pour l'automobile et l'IoT.",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-invests-more-than-100-million-euros-to-strengthen-the-production-capacities-of-its-rousset-site-c3426.html"
+      "label": "Nuvacore Série A finalisée, 30 nov. 2026",
+      "value": ">$200M",
+      "context": "Série A annoncée par la startup Nuvacore (CPU pour data‑centers IA); round mené par Coatue; participation stratégique d’Arm.",
+      "comparison": "Round finalise une levée seed récente (2026) en très peu de mois; valorisation annoncée supérieure à 2,2 Md$ contre seed inconnu publiquement.",
+      "stakes": "Réallocation de capital vers CPU généralistes ; pression concurrentielle pour Intel/AMD et signal d’appétit pour hardware IA non‑GPU.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
     },
     {
-      "label": "Nvidia — pays vers lesquels livraisons suspendues, 26 Nov 2026",
-      "value": "4",
-      "context": "Nombre de pays d’Asie du Sud‑Est (Malaisie, Singapour, Thaïlande, Indonésie) vers lesquels Nvidia a demandé la suspension d'envois de serveurs contenant ses puces, d'après un reportage du FT (26/11/2026).",
-      "comparison": "4 pays concernés ≲ « single‑digit % » des livraisons globales de Nvidia (indication chiffrée fournie par le Financial Times, Nov 2026).",
-      "stakes": "Contrainte opérationnelle sur voies tertiaires d'accès au calcul avancé pour la région; test pratique des new US export controls et risque de redéploiement des commandes vers d'autres hubs.",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112"
+      "label": "Commande DGA: 50 000 obus 155 mm (12 Nov 2026)",
+      "value": "50,000",
+      "context": "Commande notifiée par la DGA le 12 novembre 2026; livraisons prévues 2029–2030; montée en cadence industrielle sur le site de La Chapelle‑St‑Ursin.",
+      "comparison": "Cadence production site : 60 000 obus/an (2025) → objectif 150 000 obus/an d’ici 2029, soit +150 % capacité relative.",
+      "stakes": "Sécurisation des stocks nationaux et renforcement souverain de la BITD; impact direct sur sous‑traitants et planification des chaînes d’approvisionnement de munitions en Europe.",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf#page=1"
     }
   ],
   "reading_room": [
     {
-      "title": "Quel C2 pour l’armée française à l’ère de l’IA ?",
-      "source": "OpexNews (12.11.2026)",
-      "why_read": "Analyse opérationnelle et industrielle approfondie sur la transformation du commandement et du contrôle (C2) en France : interopérabilité, dépendances technologiques et impératif de souveraineté. Indispensable pour comprendre comment l’IA change doctrine, chaîne d’approvisionnement BITD et exigences de résilience.",
-      "url": "https://opexnews.fr/commandement-c2-connecte-armee-francaise/"
-    },
-    {
-      "title": "AI agents are coming for big business",
-      "source": "Financial Times — The Big Read (28.11.2026)",
-      "why_read": "Grand format qui évalue l’impact concret des agents IA sur modèles d’affaires, concurrence et décisions d’achat d’entreprises ; utile pour saisir les retombées stratégiques sur productivité, risques de lock‑in fournisseur et besoins de gouvernance dans les grandes entreprises.",
-      "url": "https://ft.trib.al/yOtH1WU"
-    },
-    {
-      "title": "After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I.",
-      "source": "The New Yorker (23.11.2026)",
-      "why_read": "Portrait approfondi et reportages sur un investisseur phare du secteur IA : utile pour comprendre les mécanismes financiers, la psychose du capital‑risque et les paris qui structurent la demande d’infrastructures (data centers, mémoire, énergie). Bonne mise en perspective narrative du risque systémique lié à l’IA.",
-      "url": "https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai"
+      "title": "La France commande 150 drones intercepteurs BLAZE",
+      "source": "OpexNews",
+      "why_read": "Article OpexNews (reportage/industrie) détaillant la commande et l’intégration industrielle locale du système d’interception BLAZE, utile pour saisir comment la DGA et les intégrateurs favorisent souveraineté industrielle, transferts de technologie et création de filières CUAS en France.",
+      "url": "https://opexnews.fr/drone-intercepteur-dga-commandeblaze-origin-robotics-dsv-solutions/"
     }
   ],
   "editorial": {
-    "title": "Export controls, cyber‑sabotage et souveraineté industrielle : le triptyque 2026",
-    "text": "Fin 2026, trois forces convergent et redessinent l’ordre stratégique : contrôles d’exportation américains qui fragmentent les circuits d’approvisionnement de compute, vagues de sabotage ciblant des infrastructures industrielles et relocalisations industrielles européennes. Pour les décideurs publics et industriels, l’urgence n’est plus seulement technique mais contractuelle : sécuriser chaînes d’approvisionnement, contractualiser la continuité d’accès au compute et intégrer la résilience cyber dans les arbitrages d’investissement."
+    "title": "Cryptographie, IA et résilience : trois priorités concrètes",
+    "text": "La coïncidence d’une découverte théorique en cryptanalyse IA et d’une flambée d’attaques assistées par agents change l’agenda des décideurs. Priorité n°1 : audit immédiat des actifs “harvest‑now, decrypt‑later”. n°2 : élargir capacité d’intervention‑incident (financement, mutualisation). n°3 : accélérer migrations post‑quantum et plans industriels pour hardware souverain. L’heure n’est plus aux scénarios : c’est du timing opérationnel."
   },
   "news": [
     {
-      "title": "France attribue le piratage des frigos à l'Iran",
-      "category": "cybersécurité / géopolitique",
-      "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
+      "title": "Anthropic: découverte théorique en cryptographie",
+      "category": "cybersécurité / IA",
+      "url": "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596"
     },
     {
-      "title": "Nvidia suspend des livraisons en Asie du Sud-Est",
-      "category": "technologie / chaîne d'approvisionnement",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112"
+      "title": "Attaques IA: cabinets d'incident débordés",
+      "category": "cybersécurité / marché",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355"
     },
     {
-      "title": "STMicro: +100 M€ pour l'usine Rousset",
-      "category": "industrie / supply chain",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-invests-more-than-100-million-euros-to-strengthen-the-production-capacities-of-its-rousset-site-c3426.html"
+      "title": "Nuvacore lève >200 M$ et vaut 2,2 Md$",
+      "category": "startups / semiconducteurs",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
     }
   ],
   "readings": [
     {
-      "title": "Quel C2 pour l’armée française à l’ère de l’IA ?",
-      "source": "OpexNews (12.11.2026)",
-      "url": "https://opexnews.fr/commandement-c2-connecte-armee-francaise/"
-    },
-    {
-      "title": "AI agents are coming for big business",
-      "source": "Financial Times — The Big Read (28.11.2026)",
-      "url": "https://ft.trib.al/yOtH1WU"
+      "title": "La France commande 150 drones intercepteurs",
+      "source": "OpexNews",
+      "url": "https://opexnews.fr/drone-intercepteur-dga-commandeblaze-origin-robotics-dsv-solutions/"
     }
   ],
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "edition": "THE SIGNAL"
 }
