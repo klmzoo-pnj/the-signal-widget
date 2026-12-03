@@ -1,137 +1,107 @@
 {
   "critical": [
     {
-      "title": "Megaspeed: 13,3 Md$ de contrats Nvidia",
-      "category": "supply_chain",
-      "summary": "Reuters (1er déc. 2026) a revu des documents internes montrant que Megaspeed a enregistré 13,3 milliards $ de contrats et approbations (110 entrées, 2024–2025) pour du matériel Nvidia soumis aux contrôles US. Cela révèle l’échelle d’un marché offshore d’accès à la puissance de calcul et pose un risque concret pour la chaîne d’approvisionnement des composants critiques et la mise en application des contrôles d’exportation.",
-      "url": "https://new.streetinsider.com/Reuters/Exclusive-Megaspeed%2Brecords%2Breveal%2B%2413%2Bbillion%2Bin%2BNvidia%2Bdeals%2Bwith%2BAlibaba%2Bunit%2C%2BInspur-linked%2Bsupplier/27416459.html"
+      "title": "UE : transparence AI, obligations du 2 déc. 2026",
+      "category": "IA / Régulation",
+      "summary": "Le Digital Omnibus modifie l’application de l’AI Act : certaines obligations de transparence (marquage visible et signature machine‑readable pour contenus générés) doivent être mises en œuvre au 2 décembre 2026. Source officielle publiée par la Commission et le Conseil. Pourquoi c’est structurant : les éditeurs et fournisseurs de contenu doivent déployer des traces techniques et mentions légales immédiates, changeant la conformité et la chaîne de valeur des médias et plateformes.",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
     },
     {
-      "title": "Cyber : les équipes d’IR refusent des victimes",
-      "category": "cybersécurité",
-      "summary": "Enquête Reuters (30 nov. 2026) : une trentaine d’équipes d’intervention constatent, en octobre, une hausse des incidents de 30 à 100 % par rapport à 2025 et déclarent parfois devoir refuser des nouveaux dossiers par manque de capacité. Signal : l’adoption d’outils agentiques augmente le volume d’attaques, créant une crise de capacité opérationnelle pour les répondants privés et publics.",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355"
+      "title": "EU : supervision financière possible des acteurs IA",
+      "category": "Macro / Régulation",
+      "summary": "Des régulateurs et responsables européens ont déclaré le 2 décembre 2026 qu’à mesure que les technologies d’IA s’intègrent aux marchés financiers, des fournisseurs IA pourraient entrer sous la surveillance DORA. Reuters a rendu compte des échanges à Paris. Pourquoi c’est important : cela ouvre la piste d’une supervision opérationnelle directe des grands fournisseurs d’IA, avec conséquences sur accès au marché, reporting et coûts de conformité pour les labs.",
+      "url": "https://kelo.com/2026/12/02/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say/"
     },
     {
-      "title": "Quandela lève €130M pour l’industrialisation quantique",
-      "category": "startups/industrie",
-      "summary": "Annonce (1er déc. 2026) : Quandela a levé €130 millions pour industrialiser la production de composants photoniques en France et en Allemagne et accélérer sa feuille de route vers la tolérance aux pannes. Importance : renforce la capacité européenne à produire composants quantiques critiques et réduit la dépendance aux fournisseurs extra-européens pour les pièces de base des calculateurs quantiques.",
-      "url": "https://www.streetinsider.com/Reuters/Quandela%2Braises%2B%E2%82%AC130%2Bmillion%2Bto%2Bexpand%2Bquantum%2Bchip%2Bproduction%2Bin%2BEurope/27416447.html"
+      "title": "Canada : intrusion cyber « assistée par l’IA »",
+      "category": "Cybersécurité / Renseignement",
+      "summary": "Le gouvernement canadien a détecté fin novembre une activité non autorisée attribuée à des acteurs utilisant des outils « AI‑enabled » ; Ottawa a pris des pages publiques hors ligne et, le 1er‑2 décembre 2026, le Premier ministre a confirmé des données compromises. Sources : communiqués officiels et dépêches Reuters/AP. Signal : montre l’essor opérationnel d’agents automatisés et la pression sur défenses nationales et chaînes sensibles.",
+      "url": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294"
     },
     {
-      "title": "Nuvacore finalise +$200M pour CPU AI",
-      "category": "hardware/VC",
-      "summary": "Communiqué et reprises (30 nov. 2026) : Nuvacore finalise une Série A de plus de $200 millions (lead Coatue, participation prévue d’Arm) valorisant la start‑up à ~ $2,2 milliards pour développer un processeur généraliste optimisé pour centres de données AI. Signal : renforcement du financement privé pour des alternatives CPU dédiées aux charges d’agents AI, potentiel repositionnement du marché d’infrastructure.",
-      "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+      "title": "BRED (France) : cyberattaque et fuite de données",
+      "category": "Cybersécurité / Finance",
+      "summary": "BRED Banque Populaire a confirmé le 2 décembre 2026 une attaque découverte le 1er décembre entraînant une fuite de données, la suspension temporaire du site et de l’application, et des investigations. Communiqué de la banque et couverture par la presse française. Pourquoi ça compte : nouvel incident dans le secteur bancaire français après d’autres attaques récentes, renforce l’urgence de plans de résilience et d’audits fournisseurs.",
+      "url": "https://www.leparisien.fr/high-tech/la-bred-banque-populaire-ciblee-par-une-cyberattaque-et-une-fuite-de-donnees-les-acces-au-site-et-a-lapplication-suspendus-02-12-2026-HF64UDRAWNDR7EGX25ERHQFHM4.php"
     }
   ],
   "radar": [
     {
-      "title": "Contrôles Chine sur robots (Annonce 63)",
-      "category": "industrie/souveraineté",
-      "summary": "Fait vérifié (30 nov. 2026) : le ministère chinois du Commerce et l’administration des douanes publient l’Annonce n°63, plaçant certains robots à pattes, articulations couple‑élevé et logiciels (OS, simulation, entraînement) sous licence d’exportation dès le 29 déc. 2026. Contexte : élargit la liste deux‑usages et touche matériels/logiciels clefs pour la robotique avancée. Signal : risque d’ajustements rapides des chaînes d’approvisionnement robotiques mondiales et opportunité pour relocalisation/contremesures réglementaires en UE.",
-      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+      "title": "OpenAI : levée de fonds en difficulté",
+      "category": "Startups / VC",
+      "summary": "Fait (1er déc. 2026) : le Financial Times, relayé par Reuters, rapporte qu’OpenAI peine à finaliser une levée privée réduite à environ 20 milliards de dollars et a repoussé des échéances pour laisser des investisseurs s’engager. Contexte : après l’IPO très médiatique d’un rival et des interrogations sur pertes et valorisation, les investisseurs réévaluent les risques. Le signal : pression sur valorisations des grands labs et sur la disponibilité de capital pour l’infra (GPU, data centers).",
+      "url": "https://new.streetinsider.com/Reuters/OpenAI%2Bstruggles%2Bto%2Bclose%2B%2420%2Bbillion%2Bfundraise%2Bas%2Binvestor%2Bdoubts%2Bgrow%2C%2BFT%2Breports/27416294.html"
     },
     {
-      "title": "Mistral publie Clipstral, embed multimodal",
-      "category": "IA/modèles",
-      "summary": "Fait (30 nov. 2026) : Mistral AI publie Mistral Multimodal Embed (« Clipstral »), un modèle open‑weight (≈1,24B paramètres) pour embeddings images/vidéo/texte multilingue (Apache‑2.0, Hugging Face). Contexte : concurrence directe aux embedders propriétaires, utile pour RAG multimodal et recherche documentaire. Signal : réduction du coût d’intégration multimodale pour start‑ups européennes et pression accrue sur fournisseurs cloud pour support natif d’embeddings open‑weight.",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
-    },
-    {
-      "title": "Nuvacore : Série A >$200M et valorisation $2,2B",
-      "category": "VC/hardware",
-      "summary": "Fait (30 nov. 2026) : Nuvacore annonce la finalisation d’une Série A > $200M menée par Coatue, valorisant la société à ~ $2,2 milliards pour développer un cœur CPU optimisé AI. Contexte : ex‑ingénieurs de Nuvia, pari sur cœur généraliste pour charges agents AI. Signal : financierement significatif pour l’écosystème CPU — potentielle concurrence indirecte aux GPU pour certaines tâches et levée de fonds qui attire capitaux vers infrastructures alternatives.",
-      "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+      "title": "Thomson Reuters : mise en œuvre marquage C2PA au 2 déc.",
+      "category": "Plateformes / Confiance",
+      "summary": "Fait (mise à jour publiée début décembre 2026) : Thomson Reuters indique qu’il applique, au 2 décembre 2026, un avertissement visible et une signature machine‑readable (C2PA) sur sorties générées par IA dans son portefeuille. Contexte : obligation issue de l’omnibus AI de l’UE. Le signal : grande agence d’information déploie techniquement le marquage — modèle opérationnel pour éditeurs et un levier pour détecteurs et régulateurs.",
+      "url": "https://www.thomsonreuters.com/content/dam/ewp-m/documents/thomsonreuters/en/pdf/other/customer-faq-eu-ai-act.pdf"
     }
   ],
-  "intelligence": [
-    {
-      "title": "France attribue sabotage de frigos à l’IRGC",
-      "category": "renseignement/cyber",
-      "summary": "Fait (9 nov. 2026) : les autorités françaises (C4/ANSSI, ministère des Affaires européennes et étrangères) ont attribué l’attaque d’octobre — altération à distance des contrôleurs frigorifiques touchant ≈700 sites — à l’unité Shahid Kaveh, liée aux Gardiens de la Révolution (IRGC). Contexte : dommages matériels, incendies et enquête judiciaire ; la France demande sanctions européennes. Signal : démontre l’utilisation opérationnelle du cyber étatique pour sabotage d’infrastructures civiles.",
-      "url": "https://apnews.com/article/6914ecf1a3285291653e103655f9e4a4"
-    }
-  ],
+  "intelligence": [],
   "data_points": [
     {
-      "label": "Megaspeed internal contracts (2024–25, dec.1/2026)",
-      "value": "$13.3B",
-      "context": "Documents internes recensant 110 approbations/contrats (équipements Nvidia, acomptes, accords data‑center) en 2024–2025.",
-      "comparison": "Reuters liste ces $13.3B vs les ~ $4.2B d’acomptes rapportés antérieurement pour Apex (données publiques citées par Reuters).",
-      "stakes": "Montre l’échelle commerciale et les vecteurs potentiels de contournement des contrôles d’exportation, forçant révisions de conformité et traçabilité.",
-      "url": "https://new.streetinsider.com/Reuters/Exclusive-Megaspeed%2Brecords%2Breveal%2B%2413%2Bbillion%2Bin%2BNvidia%2Bdeals%2Bwith%2BAlibaba%2Bunit%2C%2BInspur-linked%2Bsupplier/27416459.html"
+      "label": "Digital Omnibus — obligation transparence (EU) 2 déc. 2026",
+      "value": "2 déc. 2026",
+      "context": "Date d’entrée en vigueur contraignante pour certains devoirs de transparence (marquage visible, signature C2PA) pour contenus IA mis sur le marché avant 2 août 2026.",
+      "comparison": "Ancienne échéance portée initialement au 2 août 2026 pour des obligations similaires ; l’omnibus a soumis des ajustements de calendrier (Commission/Council, mai–juillet 2026).",
+      "stakes": "Oblige éditeurs et plateformes à déployer marquage/metadata immédiats ; impact direct sur workflows éditoriaux, conformité et outils d’authentification.",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
     },
     {
-      "label": "Quandela Series C (1 déc. 2026)",
-      "value": "€130M",
-      "context": "Financement annoncé pour industrialiser la production de composants photoniques et ouvrir une cleanroom en Allemagne (France+Allemagne).",
-      "comparison": "€130M vs Série B antérieure de €50M (nov.2023) — hausse de +160% en montant engagé par tour.",
-      "stakes": "Accélère souveraineté industrielle européenne en composants quantiques, réduit dépendance et échelle de production pour déploiements HPC/quantum.",
-      "url": "https://www.streetinsider.com/Reuters/Quandela%2Braises%2B%E2%82%AC130%2Bmillion%2Bto%2Bexpand%2Bquantum%2Bchip%2Bproduction%2Bin%2BEurope/27416447.html"
+      "label": "CTPP désignés par DORA — nombre publié 18 nov. 2025",
+      "value": "19",
+      "context": "Nombre de fournisseurs désignés comme 'Critical ICT Third‑Party Providers' par les ESAs dans la première liste publiée le 18 novembre 2025.",
+      "comparison": "Contre 0 fournisseurs sous supervision directe DORA avant la liste du 18/11/2025 (première publication officielle).",
+      "stakes": "Montre que les superviseurs européens peuvent déjà exercer un contrôle direct sur fournisseurs critiques (cloud, data, plateforme) — precedent pour d’éventuelles désignations d’acteurs IA.",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital"
     },
     {
-      "label": "Augmentation incidents (oct. 2026)",
-      "value": "+30–100%",
-      "context": "Enquête Reuters sur 16 sociétés d’IR, tech et assurances : hausse des signalements d’incidents en octobre 2026 selon les répondants.",
-      "comparison": "Augmentation mesurée vs octobre 2025 (base annuelle) rapportée par les entreprises interrogées (plage 30–100%).",
-      "stakes": "Indique une crise de capacité des répondants et une possible avance temporaire des attaquants grâce aux outils agentiques ; implications pour assurance et résilience publique.",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355"
+      "label": "Corps export/Supply — Corée du Sud : exportations annuelles 2026",
+      "value": ">1 T$",
+      "context": "Le ministère coréen et la presse (Korea Herald) ont indiqué que les exportations annuelles de la Corée du Sud ont franchi pour la première fois la barre du trillion de dollars lors de novembre 2026, portées par les ventes de puces pour centres AI.",
+      "comparison": "Vs 2025 : ≈$709.7B (total 2025) ; progression rapide due à l’explosion des exportations de semiconducteurs en 2026.",
+      "stakes": "Confirme la concentration géographique de la production (KR) et la dépendance des chaînes d’infrastructure AI sur mémoire/puces ; menace la diversification et accélère les risques géopolitiques sur la supply chain.",
+      "url": "https://www.koreaherald.com/article/10943079"
     }
   ],
   "reading_room": [
     {
-      "title": "Mistral Multimodal Embed",
-      "source": "Mistral AI",
-      "why_read": "Publication technique officielle (30 nov. 2026) présentant Clipstral : un embedder open‑weight multimodal (images, vidéo, texte multilingue) avec métriques et code. Lecture utile pour comprendre l’état de l’art open‑weight en recherche multimodale et ses impacts sur RAG, indexation et souveraineté des stacks d’embeddings.",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
-    },
-    {
-      "title": "Quel C2 pour l’armée française",
+      "title": "Budget des armées : la promesse survivra‑t‑elle à 2027 ?",
       "source": "OpexNews",
-      "why_read": "Reportage d’analyse (novembre 2026) sur l’évolution du commandement (C2) et l’intégration de l’IA dans la BITD française. Offre une lecture opérationnelle et industrielle unique sur besoins d’interopérabilité, résilience logistique et priorités d’achat public — essentiel pour décideurs défense/industrie.",
-      "url": "https://opexnews.fr/commandement-c2-connecte-armee-francaise/"
-    },
-    {
-      "title": "How Jensen Huang’s Affair Spiraled Into a National Security Nightmare",
-      "source": "The Wall Street Journal",
-      "why_read": "Enquête longue (nov. 2026) liant décisions de vente d’AI chips, réseaux commerciaux en Asie du Sud‑Est et risques de compromission stratégique : utile pour comprendre comment relations privées, transactions commerciales et contrôles d’exportation interagissent pour créer risques systémiques.",
-      "url": "https://apple.news/AFBHmQLGTS1WhZ3mPm75I6g"
+      "why_read": "Analyse récente (novembre 2026) des équilibres budgétaires, des commandes publiques et des conséquences pour la BITD française ; utile pour comprendre comment les décisions politiques à court terme pèsent sur la viabilité industrielle et l’écosystème des fournisseurs stratégiques.",
+      "url": "https://opexnews.fr/budget-armees-defense-2027-presidentielle/"
     }
   ],
   "editorial": {
-    "title": "Priorité : résilience industrielle et défense cyber",
-    "text": "La convergence d’un marché noir d’accès à la puissance de calcul (Megaspeed), d’une explosion d’attaques AI‑assistées et d’efforts européens pour « fabriquer localement » (quantique, semi‑conducteurs, robotique) impose un changement. Les Etats et entreprises doivent lier règles d’export, contrôles d’end‑use et financement public pour accélérer relocalisation critique, renforcement des capacités IR et traçabilité des chaînes (inventaire, audits, standards), sans étouffer l’innovation privée."
+    "title": "Courte Note : régulation, rupture IA et résilience opérationnelle",
+    "text": "Les annonces européennes (Digital Omnibus, échéances de transparence) et la montée d’intrusions qualifiées d’« AI‑enabled » illustrent un basculement : la régulation ne vise plus seulement la responsabilité algorithmique mais l’architecture opérationnelle des chaînes (cloud, fournisseurs critiques). Attendre que les acteurs s’ajustent volontiers est risqué — l’UE avance en imposant des obligations techniques. Résultat : pression accrue sur l’infra, renchérissement de la conformité et une fenêtre d’opportunité pour fournisseurs européens souverains."
   },
   "news": [
     {
-      "title": "Megaspeed: 13,3 Md$ de contrats Nvidia",
-      "category": "supply_chain",
-      "url": "https://new.streetinsider.com/Reuters/Exclusive-Megaspeed%2Brecords%2Breveal%2B%2413%2Bbillion%2Bin%2BNvidia%2Bdeals%2Bwith%2BAlibaba%2Bunit%2C%2BInspur-linked%2Bsupplier/27416459.html"
+      "title": "UE : transparence AI, obligations du 2 déc. 2026",
+      "category": "IA / Régulation",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
     },
     {
-      "title": "Cyber : les équipes d’IR refusent des victimes",
-      "category": "cybersécurité",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveoverwhelmed-cyber-firms-turn-away-hack-victims-as-aipowered-attacks-surge-5055355"
+      "title": "EU : supervision financière possible des acteurs IA",
+      "category": "Macro / Régulation",
+      "url": "https://kelo.com/2026/12/02/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say/"
     },
     {
-      "title": "Quandela lève €130M pour l’industrialisation quantique",
-      "category": "startups/industrie",
-      "url": "https://www.streetinsider.com/Reuters/Quandela%2Braises%2B%E2%82%AC130%2Bmillion%2Bto%2Bexpand%2Bquantum%2Bchip%2Bproduction%2Bin%2BEurope/27416447.html"
+      "title": "Canada : intrusion cyber « assistée par l’IA »",
+      "category": "Cybersécurité / Renseignement",
+      "url": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294"
     }
   ],
   "readings": [
     {
-      "title": "Mistral Multimodal Embed",
-      "source": "Mistral AI",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
-    },
-    {
-      "title": "Quel C2 pour l’armée française",
+      "title": "Budget des armées : la promesse survivra‑t‑elle",
       "source": "OpexNews",
-      "url": "https://opexnews.fr/commandement-c2-connecte-armee-francaise/"
+      "url": "https://opexnews.fr/budget-armees-defense-2027-presidentielle/"
     }
   ],
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "edition": "THE SIGNAL"
 }
