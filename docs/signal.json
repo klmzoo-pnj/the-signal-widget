@@ -1,107 +1,131 @@
 {
   "critical": [
     {
-      "title": "UE : transparence AI, obligations du 2 déc. 2026",
-      "category": "IA / Régulation",
-      "summary": "Le Digital Omnibus modifie l’application de l’AI Act : certaines obligations de transparence (marquage visible et signature machine‑readable pour contenus générés) doivent être mises en œuvre au 2 décembre 2026. Source officielle publiée par la Commission et le Conseil. Pourquoi c’est structurant : les éditeurs et fournisseurs de contenu doivent déployer des traces techniques et mentions légales immédiates, changeant la conformité et la chaîne de valeur des médias et plateformes.",
-      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
+      "title": "Anthropic débute en Bourse à valorisation record",
+      "category": "marchés/technologie",
+      "summary": "Le 19 novembre 2026, Anthropic (Claude) a réalisé l’IPO la plus importante de l’histoire en levant 81,3 Md$ et en atteignant une valorisation publique proche de 1,5–1,8 T$. C’est un test public de l’économie des « frontier AI » : liquidités massives pour l’écosystème IA, pression sur la profitabilité et redéploiement du capital-risque vers des géants cotés.",
+      "url": "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=1"
     },
     {
-      "title": "EU : supervision financière possible des acteurs IA",
-      "category": "Macro / Régulation",
-      "summary": "Des régulateurs et responsables européens ont déclaré le 2 décembre 2026 qu’à mesure que les technologies d’IA s’intègrent aux marchés financiers, des fournisseurs IA pourraient entrer sous la surveillance DORA. Reuters a rendu compte des échanges à Paris. Pourquoi c’est important : cela ouvre la piste d’une supervision opérationnelle directe des grands fournisseurs d’IA, avec conséquences sur accès au marché, reporting et coûts de conformité pour les labs.",
-      "url": "https://kelo.com/2026/12/02/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say/"
+      "title": "UE: obligation de marquage des contenus IA",
+      "category": "régulation/technologie",
+      "summary": "La Commission et les co-législateurs ont fixé la mise en oeuvre des obligations de transparence (marquage/watermarking) et réduit la période de grâce : l’échéance pour appliquer le marquage est le 2 décembre 2026. Cette exigence contraint fournisseurs de modèles génératifs (GPAI) à modifier produits et pipelines de diffusion ou à subir contrôles et sanctions.",
+      "url": "https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/"
     },
     {
-      "title": "Canada : intrusion cyber « assistée par l’IA »",
-      "category": "Cybersécurité / Renseignement",
-      "summary": "Le gouvernement canadien a détecté fin novembre une activité non autorisée attribuée à des acteurs utilisant des outils « AI‑enabled » ; Ottawa a pris des pages publiques hors ligne et, le 1er‑2 décembre 2026, le Premier ministre a confirmé des données compromises. Sources : communiqués officiels et dépêches Reuters/AP. Signal : montre l’essor opérationnel d’agents automatisés et la pression sur défenses nationales et chaînes sensibles.",
-      "url": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294"
+      "title": "Attaques cyber alimentées par IA se multiplient",
+      "category": "cybersécurité",
+      "summary": "Début décembre 2026, CERT‑EU et plusieurs agences nationales signalent des intrusions automatisées et l’usage d’agents IA pour accélérer scans et exploitation (bilan public actualisé le 1‑2 déc. 2026). Cette nouvelle tactique réduit les délais d’attaque, augmente l’échelle et force entreprises et opérateurs d’infrastructures à revoir réponses, fournisseurs de sécurité et plans de continuité.",
+      "url": "https://www.cert.europa.eu/publications/threat-intelligence/cb26-12/pdf#page=1"
     },
     {
-      "title": "BRED (France) : cyberattaque et fuite de données",
-      "category": "Cybersécurité / Finance",
-      "summary": "BRED Banque Populaire a confirmé le 2 décembre 2026 une attaque découverte le 1er décembre entraînant une fuite de données, la suspension temporaire du site et de l’application, et des investigations. Communiqué de la banque et couverture par la presse française. Pourquoi ça compte : nouvel incident dans le secteur bancaire français après d’autres attaques récentes, renforce l’urgence de plans de résilience et d’audits fournisseurs.",
-      "url": "https://www.leparisien.fr/high-tech/la-bred-banque-populaire-ciblee-par-une-cyberattaque-et-une-fuite-de-donnees-les-acces-au-site-et-a-lapplication-suspendus-02-12-2026-HF64UDRAWNDR7EGX25ERHQFHM4.php"
+      "title": "UE saisit Meta pour publicités frauduleuses",
+      "category": "régulation/plateformes",
+      "summary": "Le 3 décembre 2026, la Commission européenne a adressé des observations préliminaires à Meta, estimant des manquements au Digital Services Act liés aux publicités trompeuses sur Facebook/Instagram. La procédure illustre le durcissement d’application des régimes numériques en Europe et crée un précédent pour la pression réglementaire sur la modération, la vérification des annonceurs et l’utilisation d’IA par les plateformes.",
+      "url": "https://apnews.com/article/c2a5025bc30bd59fc81495f0a5a05774"
     }
   ],
   "radar": [
     {
-      "title": "OpenAI : levée de fonds en difficulté",
-      "category": "Startups / VC",
-      "summary": "Fait (1er déc. 2026) : le Financial Times, relayé par Reuters, rapporte qu’OpenAI peine à finaliser une levée privée réduite à environ 20 milliards de dollars et a repoussé des échéances pour laisser des investisseurs s’engager. Contexte : après l’IPO très médiatique d’un rival et des interrogations sur pertes et valorisation, les investisseurs réévaluent les risques. Le signal : pression sur valorisations des grands labs et sur la disponibilité de capital pour l’infra (GPU, data centers).",
-      "url": "https://new.streetinsider.com/Reuters/OpenAI%2Bstruggles%2Bto%2Bclose%2B%2420%2Bbillion%2Bfundraise%2Bas%2Binvestor%2Bdoubts%2Bgrow%2C%2BFT%2Breports/27416294.html"
+      "title": "Anthropic identifie méthode théorique pour casser la cryptographie",
+      "category": "cybersécurité/IA",
+      "summary": "Fait (1er déc. 2026) : Anthropic a publié quatre documents décrivant une attaque théorique contre certaines constructions de cryptographie post‑quantique. Contexte : la découverte a déclenché la formation d’un « Cryptography Incident Review Group » et des réactions de NCSC/NSA. Signal : accélération urgente vers le standard PQC ; impact sur banques, clouds et fournisseurs d’IA à court/moyen terme.",
+      "url": "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596"
     },
     {
-      "title": "Thomson Reuters : mise en œuvre marquage C2PA au 2 déc.",
-      "category": "Plateformes / Confiance",
-      "summary": "Fait (mise à jour publiée début décembre 2026) : Thomson Reuters indique qu’il applique, au 2 décembre 2026, un avertissement visible et une signature machine‑readable (C2PA) sur sorties générées par IA dans son portefeuille. Contexte : obligation issue de l’omnibus AI de l’UE. Le signal : grande agence d’information déploie techniquement le marquage — modèle opérationnel pour éditeurs et un levier pour détecteurs et régulateurs.",
-      "url": "https://www.thomsonreuters.com/content/dam/ewp-m/documents/thomsonreuters/en/pdf/other/customer-faq-eu-ai-act.pdf"
+      "title": "Appel conjoint pour migrer vers la cryptographie post‑quantique",
+      "category": "cybersécurité/industrie",
+      "summary": "Fait (2–3 déc. 2026) : le gouvernement américain, la NSA, NIST et huit grands acteurs tech (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) ont demandé publiquement d’accélérer la migration vers les algorithmes post‑quantiques. Contexte : communiqué officiel et briefings classifiés après découvertes IA. Signal : calendrier d’investissement massif en mise à jour de TLS/PKI et forte demande pour fournisseurs de PQC et audits cryptographiques.",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf#page=1"
+    },
+    {
+      "title": "OpenAI : la finance scrute la monétisation (entretien CFO)",
+      "category": "startups/VC/marchés",
+      "summary": "Fait (4 déc. 2026) : l’interview exclusive de la CFO d’OpenAI rappelle que « confiance » et monétisation sont prioritaires pour les investisseurs, après l’IPO d’Anthropic. Contexte : marché secondaire volatil et pression sur valorisations IA publiques. Signal : les nouveaux entrants cotés redéfinissent l’appétit pour le capital, les conditions de financement et les attentes en matière de reporting et gouvernance.",
+      "url": "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar"
     }
   ],
-  "intelligence": [],
+  "intelligence": [
+    {
+      "title": "NCSC juge la découverte théorique; préconisations immédiates",
+      "category": "renseignement/cyber",
+      "summary": "Le 1er décembre 2026, le National Cyber Security Centre (R.-U.) a publié une évaluation des travaux publiés par Anthropic : avancée mathématique notable mais pas d’impact pratique immédiat sur les algorithmes lattice‑based standardisés (ML‑KEM, ML‑DSA). Contexte : mobilisation conjointe de cryptographes et gouvernements. Signal : création de mécanismes d’alerte, meilleure coordination OSD/OCN et revue des dépendances industrielles en cryptographie.",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf#page=1"
+    }
+  ],
   "data_points": [
     {
-      "label": "Digital Omnibus — obligation transparence (EU) 2 déc. 2026",
-      "value": "2 déc. 2026",
-      "context": "Date d’entrée en vigueur contraignante pour certains devoirs de transparence (marquage visible, signature C2PA) pour contenus IA mis sur le marché avant 2 août 2026.",
-      "comparison": "Ancienne échéance portée initialement au 2 août 2026 pour des obligations similaires ; l’omnibus a soumis des ajustements de calendrier (Commission/Council, mai–juillet 2026).",
-      "stakes": "Oblige éditeurs et plateformes à déployer marquage/metadata immédiats ; impact direct sur workflows éditoriaux, conformité et outils d’authentification.",
-      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
+      "label": "Anthropic - produit IPO, 19 nov. 2026",
+      "value": "81,3 Md$",
+      "context": "Montant brut levé lors de l’offre publique initiale (offering priced 18–19 nov. 2026).",
+      "comparison": "+6,3 Md$ vs SpaceX (offre de base $75,0 Md, juin 2026) ; Anthropic dépasse l’offre directe précédente enregistrée en 2026.",
+      "stakes": "Mesure de l’afflux de capitaux disponibles pour l’écosystème IA ; influence sur liquidité du marché et capacité d’investissement infrastructure.",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-valued-at-15-trillion-as-ipo-raises-record-81-billion-5037110"
     },
     {
-      "label": "CTPP désignés par DORA — nombre publié 18 nov. 2025",
-      "value": "19",
-      "context": "Nombre de fournisseurs désignés comme 'Critical ICT Third‑Party Providers' par les ESAs dans la première liste publiée le 18 novembre 2025.",
-      "comparison": "Contre 0 fournisseurs sous supervision directe DORA avant la liste du 18/11/2025 (première publication officielle).",
-      "stakes": "Montre que les superviseurs européens peuvent déjà exercer un contrôle direct sur fournisseurs critiques (cloud, data, plateforme) — precedent pour d’éventuelles désignations d’acteurs IA.",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital"
+      "label": "Anthropic - actions vendues IPO, 20 nov. 2026",
+      "value": "1,127 M",
+      "context": "Nombre total d’actions de classe A vendues lors de la clôture de l’IPO (inclut greenshoe et exercise options).",
+      "comparison": "vs plan initial 825 M d’actions prévu avant l’augmentation ; +302 M actions (+37 %) d’offre finale effective.",
+      "stakes": "Accroît la dilution, explique le montant levé record et la présence d’actions disponibles pour investisseurs institutionnels et indices.",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/391da6b2-730a-4921-97cc-908a3c2a65cc.pdf#page=4"
     },
     {
-      "label": "Corps export/Supply — Corée du Sud : exportations annuelles 2026",
-      "value": ">1 T$",
-      "context": "Le ministère coréen et la presse (Korea Herald) ont indiqué que les exportations annuelles de la Corée du Sud ont franchi pour la première fois la barre du trillion de dollars lors de novembre 2026, portées par les ventes de puces pour centres AI.",
-      "comparison": "Vs 2025 : ≈$709.7B (total 2025) ; progression rapide due à l’explosion des exportations de semiconducteurs en 2026.",
-      "stakes": "Confirme la concentration géographique de la production (KR) et la dépendance des chaînes d’infrastructure AI sur mémoire/puces ; menace la diversification et accélère les risques géopolitiques sur la supply chain.",
-      "url": "https://www.koreaherald.com/article/10943079"
+      "label": "UE - période de grâce marquage IA, décision",
+      "value": "3 mois",
+      "context": "Délai de mise en oeuvre réduit pour solutions de transparence (watermarking) applicable aux systèmes IA génératifs.",
+      "comparison": "raccourci de 6 mois à 3 mois par rapport à la période initialement prévue lors du trilogue (modification adoptée en mai 2026).",
+      "stakes": "Compresse le calendrier de conformité pour fournisseurs de GPAI ; risque opérationnel et coût pour adaptateurs de contenu et plateformes de distribution.",
+      "url": "https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/"
     }
   ],
   "reading_room": [
     {
-      "title": "Budget des armées : la promesse survivra‑t‑elle à 2027 ?",
-      "source": "OpexNews",
-      "why_read": "Analyse récente (novembre 2026) des équilibres budgétaires, des commandes publiques et des conséquences pour la BITD française ; utile pour comprendre comment les décisions politiques à court terme pèsent sur la viabilité industrielle et l’écosystème des fournisseurs stratégiques.",
-      "url": "https://opexnews.fr/budget-armees-defense-2027-presidentielle/"
+      "title": "Anthropic and the Monetization of Paradise",
+      "source": "The New Yorker",
+      "why_read": "Enquête longue (30 nov. 2026) qui décortique le prospectus, la stratégie commerciale d’Anthropic et les tensions internes entre sécurité et croissance. Utile pour comprendre comment un laboratoire d’avant‑garde transforme la recherche en modèle économique et les implications pour gouvernance et capital.",
+      "url": "https://www.newyorker.com/news/the-lede/anthropic-and-the-monetization-of-paradise"
+    },
+    {
+      "title": "Front page — The Wall Street Journal (Nov 20, 2026)",
+      "source": "The Wall Street Journal",
+      "why_read": "La couverture de WSJ (édition du 20 nov. 2026) propose un panorama éditorial et d’enquête sur l’IPO d’Anthropic, ses effets sur les marchés et les débats internes sur la sécurité des modèles — lecture essentielle pour décideurs financiers et politiques.",
+      "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-11-20/front-page.pdf#page=1"
     }
   ],
   "editorial": {
-    "title": "Courte Note : régulation, rupture IA et résilience opérationnelle",
-    "text": "Les annonces européennes (Digital Omnibus, échéances de transparence) et la montée d’intrusions qualifiées d’« AI‑enabled » illustrent un basculement : la régulation ne vise plus seulement la responsabilité algorithmique mais l’architecture opérationnelle des chaînes (cloud, fournisseurs critiques). Attendre que les acteurs s’ajustent volontiers est risqué — l’UE avance en imposant des obligations techniques. Résultat : pression accrue sur l’infra, renchérissement de la conformité et une fenêtre d’opportunité pour fournisseurs européens souverains."
+    "title": "Chronique — Le jour d’après pour l’IA publique",
+    "text": "L’IPO d’Anthropic et la révélation cryptographique transforment une bulle spéculative en crise de confiance réglementaire et opérationnelle. À court terme, les acteurs doivent financer la migration vers des standards post‑quantiques et internaliser audits, traçabilité et gouvernance. À moyen terme, les Etats gagneront à favoriser chaînes d’approvisionnement souveraines en cloud et composants critiques pour réduire la vulnérabilité des services essentiels."
   },
   "news": [
     {
-      "title": "UE : transparence AI, obligations du 2 déc. 2026",
-      "category": "IA / Régulation",
-      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1024/IP_26_1024_EN.pdf"
+      "title": "Anthropic débute en Bourse à valorisation record",
+      "category": "marchés/technologie",
+      "url": "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=1"
     },
     {
-      "title": "EU : supervision financière possible des acteurs IA",
-      "category": "Macro / Régulation",
-      "url": "https://kelo.com/2026/12/02/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say/"
+      "title": "UE: obligation de marquage des contenus IA",
+      "category": "régulation/technologie",
+      "url": "https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/"
     },
     {
-      "title": "Canada : intrusion cyber « assistée par l’IA »",
-      "category": "Cybersécurité / Renseignement",
-      "url": "https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294"
+      "title": "Attaques cyber alimentées par IA se multiplient",
+      "category": "cybersécurité",
+      "url": "https://www.cert.europa.eu/publications/threat-intelligence/cb26-12/pdf#page=1"
     }
   ],
   "readings": [
     {
-      "title": "Budget des armées : la promesse survivra‑t‑elle",
-      "source": "OpexNews",
-      "url": "https://opexnews.fr/budget-armees-defense-2027-presidentielle/"
+      "title": "Anthropic and the Monetization of Paradise",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/news/the-lede/anthropic-and-the-monetization-of-paradise"
+    },
+    {
+      "title": "Front page — The Wall Street Journal (Nov 20",
+      "source": "The Wall Street Journal",
+      "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-11-20/front-page.pdf#page=1"
     }
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "edition": "THE SIGNAL"
 }
