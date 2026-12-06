@@ -1,106 +1,101 @@
 {
   "critical": [
     {
-      "title": "DORA : surveillance financière probable des IA",
+      "title": "UE: Omnibus IA, règles partielles applicables",
       "category": "régulation / IA",
-      "summary": "Le 2 décembre 2026, des responsables européens ont déclaré que des fournisseurs d’IA pourraient être désignés comme « critical ICT providers » et tomber sous la supervision directe de DORA (Digital Operational Resilience Act). Cette évolution traduit la reconnaissance du rôle systémique des modèles AI dans les marchés financiers et ouvre la voie à inspections, obligations de résilience et sanctions directes pour les fournisseurs jugés critiques.",
-      "url": "https://www.investing.com/news/stock-market-news/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-5062179"
+      "summary": "Le règlement amendé (Digital Omnibus) a activé, au 2 décembre 2026, des dispositions ciblées de l’AI Act (dont l’interdiction des deepfakes sexuels non consensuels et des obligations de transparence pour certains générateurs de contenu). C’est un pas concret vers l’application sélective des normes européennes et cela accélère les obligations de conformité pour fournisseurs GPF, plateformes et opérateurs de médias numériques.",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf#page=1"
     },
     {
-      "title": "Alerte NSA : migration urgente vers PQC",
-      "category": "cybersécurité / cryptographie",
-      "summary": "Le 2 décembre 2026 l’NSA a recommandé aux gestionnaires de « National Security Systems » d’accélérer la transition vers la cryptographie post-quantique (PQC); parallèlement ONCD/CISA/NSA ont déclaré, après consultation des laboratoires, qu’il n’y a pas de menace « immédiate et généralisée ». Huit grands acteurs tech ont appelé à migrer vite. Signal structurant : planning, coûts et priorités d’achat IT doivent être revus dans l’urgence.",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      "title": "MI6: l'IA pose 'risques catastrophiques'",
+      "category": "renseignement / cybersécurité",
+      "summary": "La cheffe du renseignement extérieur britannique a alerté au Doha Forum (5 déc. 2026) sur des « risques potentiellement catastrophiques » liés à l’IA et a appelé à des garde‑fous internationaux, citant notamment une attaque « AI‑enabled » ayant visé le Department for Work and Pensions (Royaume‑Uni). Message stratégique: les services de renseignement placent l’IA au cœur de la planification de crise et de la coopération diplomatique.",
+      "url": "https://apnews.com/article/0bed11c8e8a1962f0fe7afad612bf75e"
     },
     {
-      "title": "France commande 50 000 obus 155 mm",
-      "category": "défense / industrie",
-      "summary": "La DGA a adressé le 12 novembre 2026 une double commande à KNDS Ammo France : 50 000 obus 155 mm (livraisons 2029–2030) et un plan d’investissement industriel pour porter la capacité de 60 000 à 150 000 obus/an d’ici 2029. Impact : renforcement rapide de la BITD française, visibilité industrielle pour la filière et pression sur les chaînes d’approvisionnement des matières premières et composants.",
-      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf#page=1"
+      "title": "DoorDash: attaque IA-assistée expose contacts",
+      "category": "cybersécurité / plateformes",
+      "summary": "DoorDash a confirmé (avis publié 3 déc. 2026) qu’en novembre des acteurs non autorisés ont utilisé « automated AI tools » pour accéder aux informations de contact d’utilisateurs et d’un petit ensemble de livreurs (dates d’accès signalées entre 22 oct. et 25 nov.). La divulgation officielle souligne la montée d’attaques « assistées par agents » et la fragilité des données clients chez les plateformes de la gig economy.",
+      "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident"
     },
     {
-      "title": "Compromission supply‑chain Optimizely signalée",
-      "category": "cyber / supply chain",
-      "summary": "Le bulletin CERT‑EU (Cyber Brief, 1er déc. 2026) documente une compromission de projets clients Optimizely via l’injection de scripts malveillants, illustrant la propagation d’attaques par la chaîne de livraison logicielle. Pourquoi c’est stratégique : les prestataires SaaS et les kits front-end deviennent des vecteurs d’intrusion à large échelle, obligeant à revoir audits, listes de dépendances et processus d’intégration fournisseurs.",
-      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/pdf#page=1"
+      "title": "Fed: réunion clé attendue, pression sur marchés",
+      "category": "macro / marchés",
+      "summary": "À quelques jours de la réunion FOMC (9 déc. 2026), les marchés anticipent une hausse de 25 points de base portant la fourchette cible à 4,00–4,25% (prévision récurrente dans les notes économiques du 4 déc.). La décision pèsera sur le coût du capital, la valorisation des techs/VC et le calibrage des banques centrales pour 2027. Les investisseurs devront arbitrer entre croissance résiliente et pressions inflationnistes persistantes.",
+      "url": "https://apnews.com/article/cc2e8f5783d96fd7e7a75d716bf09f0d"
     }
   ],
-  "radar": [
-    {
-      "title": "Foxconn confirme une brèche et demande 15 M$",
-      "category": "cyber / supply chain",
-      "summary": "Le 4 décembre 2026 Foxconn a confirmé une intrusion informatique avec une rançon réclamée (15 M$) selon des médias techniques; l’impact potentiel est élevé car Foxconn est un maillon clé de la production mondiale d’électronique. Signal : une attaque sur un intégrateur de niveau 1 peut retarder livraisons de composants critiques et contraindre clients (constructeurs, datacenters) à revoir calendriers et audits de continuité.",
-      "url": "https://www.techradar.com/pro/security/foxconn-confirms-suffering-security-breach-says-hackers-wanted-usd15-million-ransom"
-    },
-    {
-      "title": "Sociétés de cybersécurité tournent des clients faute de capacité",
-      "category": "cyber / marché",
-      "summary": "En fin novembre–début décembre 2026, un sondage relayé par la presse technique (reprenant un examen Reuters) indique que plusieurs ESN/cybersécurité ont augmenté leurs refus de dossiers, citant une hausse d’incidents pilotés par IA (30–100 % selon répondants). Signal : tension aiguë sur l’offre de réponse aux incidents et sur la capacité opérationnelle du marché, ce qui fait monter les primes, les délais d’intervention et fragilise la protection des PME stratégiques.",
-      "url": "https://www.itpro.com/cyber-resilience/threat-intelligence/security-firms-face-doubling-in-incidents-thanks-to-ai"
-    }
-  ],
+  "radar": [],
   "intelligence": [
     {
-      "title": "Jensen Huang admet des « smuggling » lors d'auditions",
-      "category": "renseignement / export controls",
-      "summary": "Lors d’auditions congrès les 1–3 décembre 2026, le PDG de NVIDIA, Jensen Huang, a reconnu que des serveurs contenant des GPU avancés avaient été « smuggled » vers la Chine; les comités interrogent la gouvernance export et des liens présumés entre fournisseurs tiers et acteurs chinois. Signal : le contrôle des chaînes d’export et la traçabilité des serveurs deviennent questions de sécurité nationale et de conformité pour les fournisseurs d’infrastructure AI.",
-      "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634"
+      "title": "Suisse: premières attaques par agents IA confirmées",
+      "category": "cybersécurité / renseignement",
+      "summary": "Le National Cyber Security Centre (NCSC‑CH) a publié une alerte (24 nov. 2026) confirmant ses premiers cas d’attaques menées avec des « agents » IA autonomes (Agentic Offensive Frameworks) ayant conduit, dans les dossiers connus, à des compromissions réussies. L’office recommande patching 24h, MFA généralisé et détection comportementale: signal d’une menace opérationnelle qui modifie les priorités de défense des opérateurs d’infrastructures critiques.",
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
     }
   ],
   "data_points": [
     {
-      "label": "DGA — commande d’obus 12 nov. 2026 (KNDS)",
-      "value": "50 000",
-      "context": "Commande de 50 000 obus de 155 mm (livraisons étalées 2029–2030) et auto‑investissement industriel pour montée en cadence.",
-      "comparison": "Représente 83 % de la production annuelle 2025 (60 000 obus/an en 2025). Les deux chiffres figurent dans le communiqué DGA (19 nov. 2026).",
-      "stakes": "Garantit stocks et visibilité de charge pour la BITD; réduit risque de pénurie en phase d’effort opérationnel et attire capacités industrielles vers la filière gros calibres.",
-      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf#page=1"
+      "label": "AI Omnibus: interdiction deepfakes non-consensuels (UE)",
+      "value": "02 Dec 2026",
+      "context": "Date d’application pour l’interdiction des IA générant contenu sexuel non consensuel, selon amendements du Digital Omnibus à l’AI Act.",
+      "comparison": "S’applique spécifiquement le 02.12.2026, alors que d’autres interdictions prévues par l’AI Act sont en vigueur depuis le 02.02.2025 (texte OJ/Council).",
+      "stakes": "Force les plateformes et éditeurs de modèles à supprimer ou bloquer ces usages; test d’application extrajudiciaire de l’AI Act sur contenus sensibles.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=oj%3AL_202401689"
     },
     {
-      "label": "Megaspeed — contrats Nvidia (revue Reuters)",
-      "value": "13,3 B$",
-      "context": "Revue de documents internes (reportée par Reuters et reprises) montre ~13,3 milliards $ de contrats liés à hardware NVIDIA (2024–2025) traités par Megaspeed.",
-      "comparison": "≈10,2 % du chiffre d’affaires NVIDIA fiscal 2025 (revenu FY2025 $130,5 Mds) — comparaison basée sur le rapport annuel NVIDIA FY2025.",
-      "stakes": "Mise en lumière d’un maillon d’intermédiation à fort volume qui alimente les risques d’évasion d’export controls et oblige contrôleurs et fabricants à durcir la traçabilité commerciale.",
-      "url": "https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-nvidia-ai-deals/"
+      "label": "FOMC attendu: fourchette cible après hausse",
+      "value": "4.00–4.25%",
+      "context": "Consensus des analyses économiques pour la cible du federal funds rate après la réunion du 9 décembre 2026 (anticipation d’un +25 pb).",
+      "comparison": "+25 bp vs 3.75–4.00% (période précédente, avant la hausse anticipée).",
+      "stakes": "Taux plus élevés augmentent le coût du capital pour startups et pèsent sur valorisations VC, M&A et financement industriel à levier.",
+      "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6"
+    },
+    {
+      "label": "NCSC‑CH: outils agentiques 'presque doublés'",
+      "value": "≈2x",
+      "context": "Selon l’alerte NCSC (24 nov. 2026), le nombre d’agents IA accessibles publiquement (ex. ARTEX, CyberStrikeAI) a presque doublé depuis octobre 2026.",
+      "comparison": "≈+100% d’outils accessibles en ligne vs octobre 2026 (base citée par NCSC‑CH).",
+      "stakes": "Multiplication des vecteurs automatisés réduit la fenêtre de réaction des défenses et oblige à renouveler priorités cyber (patching, MFA, monitoring comportemental).",
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
     }
   ],
   "reading_room": [
     {
-      "title": "La mission sensibilisation de la DGSI à l'Élysée",
+      "title": "How Paris ended up blaming Tehran for refrigerator hacks",
       "source": "Intelligence Online",
-      "why_read": "Enquête courte mais ciblée (23 nov. 2026) sur l’intervention récente de la DGSI auprès de la présidence : utile pour comprendre l’escalade de l’attention politique française aux risques cyber, les priorités de souveraineté et l’effet sur la gouvernance des opérateurs critiques.",
-      "url": "https://www.intelligenceonline.fr/europe-russie/2026/11/23/la-mission-sensibilisation-de-la-dgsi-a-l-elysee%2C110933712-eve"
+      "why_read": "Enquête procédurale (26 nov. 2026) sur la chronologie des décisions et des réunions secrètes ayant conduit Paris à accuser l’Iran pour des sabotages de chaînes froides: utile pour comprendre comment l’analyse de renseignements techniques devient instrument de choix diplomatique et de désignation publique d’un État‑acteur.",
+      "url": "https://www.intelligenceonline.com/europe-russia/2026/11/26/how-paris-ended-up-blaming-tehran-for-refrigerator-hacks%2C110937637-eve"
     }
   ],
   "editorial": {
-    "title": "Régulation, sécurité et industrie : trois accélérateurs",
-    "text": "Les événements de début décembre 2026 tracent une nouvelle donne : (1) les régulateurs européens veulent intégrer les fournisseurs d’IA dans DORA, (2) les agences américaines ordonnent une migration urgente vers la cryptographie post‑quantique, et (3) la pression sur les chaînes d’approvisionnement (GPU, munitions) s’intensifie. Ensemble, ces signaux imposent aux dirigeants technologiques et industriels de re-prioriser résilience opérationnelle, traçabilité des fournisseurs et plans d’investissement à horizon 2027–2030."
+    "title": "Signal principal: l’IA agentique bascule la menace vers l’opérationnel",
+    "text": "Les événements récents — attaques IA‑assistées contre administrations et plateformes, la confirmation par la Suisse d’agents IA opérationnels, et l’entrée en vigueur ciblée de règles européennes — tracent une logique claire: l’IA n’est plus qu’un enjeu théorique de sécurité, elle redéfinit l’alerte opérationnelle, la résilience industrielle et l’agenda réglementaire. Les dirigeants doivent combiner patching accéléré, audits d’accès et scénarios de souveraineté technologique — et anticiper des coûts de conformité et d’assurance cyber très supérieurs en 2027."
   },
   "news": [
     {
-      "title": "DORA : surveillance financière probable des IA",
+      "title": "UE: Omnibus IA, règles partielles applicables",
       "category": "régulation / IA",
-      "url": "https://www.investing.com/news/stock-market-news/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-5062179"
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/883233/Entry%20into%20force%20or%20application%20of%20EU%20legislation%20-%20Key%20milestones%20%281%20-%2031%20December%29%20.pdf#page=1"
     },
     {
-      "title": "Alerte NSA : migration urgente vers PQC",
-      "category": "cybersécurité / cryptographie",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      "title": "MI6: l'IA pose 'risques catastrophiques'",
+      "category": "renseignement / cybersécurité",
+      "url": "https://apnews.com/article/0bed11c8e8a1962f0fe7afad612bf75e"
     },
     {
-      "title": "France commande 50 000 obus 155 mm",
-      "category": "défense / industrie",
-      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_A_Obus%20de%20155%20mm%20%20la%20DGA%20adresse%20%C3%A0%20KNDS%20Ammo%20France%20une%20double%20commande.pdf#page=1"
+      "title": "DoorDash: attaque IA-assistée expose contacts",
+      "category": "cybersécurité / plateformes",
+      "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident"
     }
   ],
   "readings": [
     {
-      "title": "La mission sensibilisation de la DGSI à l'Élysée",
+      "title": "How Paris ended up blaming Tehran for",
       "source": "Intelligence Online",
-      "url": "https://www.intelligenceonline.fr/europe-russie/2026/11/23/la-mission-sensibilisation-de-la-dgsi-a-l-elysee%2C110933712-eve"
+      "url": "https://www.intelligenceonline.com/europe-russia/2026/11/26/how-paris-ended-up-blaming-tehran-for-refrigerator-hacks%2C110937637-eve"
     }
   ],
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "edition": "THE SIGNAL"
 }
