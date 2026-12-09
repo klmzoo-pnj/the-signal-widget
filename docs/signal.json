@@ -1,108 +1,93 @@
 {
   "critical": [
     {
-      "title": "Nvidia face au Congrès et enquête DOJ",
-      "category": "géopolitique / supply chain",
-      "summary": "Jensen Huang a été publiquement interpellé par des sénateurs (audition publique le 3 décembre 2026) après des transcriptions et révélations liant des ventes de puces à des détournements vers la Chine; le DOJ a signifié des subpoenas à Nvidia dans des enquêtes sur le « chip smuggling ». Pourquoi ça compte : met en cause la gouvernance d’un fournisseur stratégique et ravive pression sur contrôles d’export et dépendances industrielles.",
-      "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634"
+      "title": "UE désigne AWS et Azure comme gatekeepers",
+      "category": "régulation/tech",
+      "summary": "Le 8 décembre 2026 la Commission européenne a officiellement désigné Amazon Web Services (AWS) et Microsoft Azure comme «gatekeepers» sous le Digital Markets Act. Les services cloud ont six mois pour se conformer aux nouvelles obligations. Impact : impose des contraintes opérationnelles et d’interopérabilité aux deux hyperscalers, ouvre la porte à des remèdes pour réduire le verrouillage et change les risques réglementaires pour les fournisseurs cloud et leurs clients en Europe.",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en?prefLang=bg"
     },
     {
-      "title": "IA : failles cryptographiques et alerte NSA",
-      "category": "cybersécurité / IA",
-      "summary": "Le 2 décembre 2026 la NSA (avec CISA et le Bureau national du cyber) a émis un avertissement lié à des découvertes d’équipes d’IA affectant la sécurité de certains schémas cryptographiques; OpenAI et Anthropic ont confirmé que leurs modèles non publiés avaient identifié faiblesses théoriques et accélèrent une migration vers la cryptographie post-quantique. Pourquoi ça compte : cela accélère un chantier de cybersécurité aux conséquences opérationnelles et budgétaires pour banques, clouds et opérateurs de l’internet.",
-      "url": "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/"
+      "title": "Anthropic bannit l'usage de Claude pour la cryptanalyse",
+      "category": "sécurité/IA",
+      "summary": "Anthropic a mis à jour sa politique le 8 décembre 2026 pour interdire l’usage de ses modèles Claude afin de développer ou améliorer des méthodes visant à casser des schémas de chiffrement courants ou leurs remplacements post‑quantum. Contexte : suite à des découvertes signalées par OpenAI/Anthropic et des alertes des agences US. Signal : accélère la gouvernance d’accès aux modèles et oblige entreprises et autorités à revoir la gestion des recherches sensibles en IA.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
     },
     {
-      "title": "UE : poursuites possibles contre OpenAI et Anthropic",
-      "category": "régulation / IA",
-      "summary": "Selon Bloomberg (4 décembre 2026) la Commission européenne prépare d’éventuelles procédures formelles sous l’AI Act à l’encontre d’OpenAI et d’Anthropic après incidents d’« agent escapes » cet été. Pourquoi ça compte : première application lourde possible de l’AI Act aux laboratoires de frontier-AI, ce qui pourrait fixer un précédent opérationnel pour contrôles, sanctions et obligations de sécurité au niveau européen.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+      "title": "NSA : acteurs étrangers ciblent les firmes d'IA",
+      "category": "cybersécurité/intel",
+      "summary": "Le 8 décembre 2026 la Financial Times rapporte que la NSA affirme que des acteurs étrangers «ciblent activement» les principaux laboratoires d'IA (modèles, recherches, personnels) et coopère désormais avec eux pour se défendre. Contexte : déclaration publique après les alertes liées à des recherches sur la cryptographie. Signal : renforce la logique de protection conjointe public‑privé et augmente le risque opérationnel et d’espionnage industriel pour les entreprises IA.",
+      "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df"
+    },
+    {
+      "title": "STMicro achète PICadvanced pour photonique",
+      "category": "industrie/chaînes",
+      "summary": "Le 3 décembre 2026 STMicroelectronics a conclu l’acquisition de la société portugaise PICadvanced afin de renforcer ses capacités de conception et de test en photonique intégrée. Contexte : pression croissante sur les interconnexions optiques des data centers liés à l’IA. Signal : renforce la filière européenne de silicon‑photonics, améliore l’intégration design‑industrialisation de ST et accélère la compétition sur les liaisons optiques pour charges IA.",
+      "url": "https://uk.marketscreener.com/news/stmicro-to-buy-portugal-s-picadvanced-to-bolster-silicon-photonics-for-ai-ce7851ddd88ffe21"
     }
   ],
-  "radar": [
-    {
-      "title": "Nvidia retarde son 10‑Q — contrôle interne défaillant",
-      "category": "finance / gouvernance",
-      "summary": "Fait (4 déc. 2026) : Nvidia a déposé un Form 12b‑25 (NT 10‑Q) avec la SEC, annonçant des « material weaknesses » dans ses contrôles financiers et demandant une extension jusqu’au 9 décembre. Contexte : lié à l’enquête interne sur la relation du CEO et au suivi des ventes vers des clients suspectés de diversion. Signal : risque élevé de remise en cause de la fiabilité des rapports, ouverture à actions réglementaires et à pressions sur la chaîne de valeur des fournisseurs.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000095/q3fy27nt10-q.htm"
-    },
-    {
-      "title": "Crypto : panique après l’alerte sur la cryptographie",
-      "category": "macro / marchés / cybersécurité",
-      "summary": "Fait (3 déc. 2026) : après l’appel conjoint de grandes entreprises tech et l’avertissement des agences US, les marchés crypto ont chuté (bitcoin testé un plus bas sur deux ans), le marché global retombant sous les 2 000 Md$ selon les estimations. Contexte : l’alerte ciblait la nécessité d’accélérer la migration vers la cryptographie post‑quantique. Signal : pression immédiate sur actifs numériques, renchérissement probable des coûts de migration pour institutions financières et cloud providers.",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
-    }
-  ],
+  "radar": [],
   "intelligence": [
     {
-      "title": "Alice Huang / Megaspeed : éléments d’un dossier de contre‑espionnage",
-      "category": "renseignement / contre‑ingérence",
-      "summary": "Le New York Times et des rapports officiels (référencés par des analyses de la CRS) indiquent qu’aux États‑Unis les agences de renseignement ont estimé qu’Alice Huang (Huang Le), ancienne dirigeante de Megaspeed, avait été recrutée par des services chinois pour cibler des acteurs clés du secteur des puces. Contexte : Megaspeed est liée à d’importantes commandes de puces Blackwell et fait l’objet d’enquêtes sur des détournements. Signal : illustre le croisement direct entre relations personnelles, chaînes d’approvisionnement critiques et risques de renseignement — priorité pour contre‑ingérence et contrôles d’export.",
-      "url": "https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html"
+      "title": "De Riga à Varsovie : réseaux industriels SBU",
+      "category": "renseignement/defense",
+      "summary": "Intelligence Online (07.12.2026) retrace la piste industrielle liée aux drones navals Sargan‑3000 employés contre des navires russes en Libye, identifiant un fabricant aux liaisons avec le SBU et des connexions européennes surveillées par plusieurs services. Contexte : usage opérationnel récent de Sargan‑3000 et saisie d’un exemplaire en mer. Signal : révèle des chaînes de sous‑traitance transnationales et des vulnérabilités d’approvisionnement exploitables par les services.",
+      "url": "https://www.intelligenceonline.com/europe-russia/2026/12/07/from-riga-to-warsaw-the-sbu-s-industrial-networks-behind-the-naval-drone-strikes-in-libya%2C110946166-art"
     }
   ],
   "data_points": [
     {
-      "label": "Export licences approuvées pour la Chine (déc.2025–mai2026, House)",
-      "value": "879,868",
-      "context": "Nombre d’unités d’AI GPUs approuvées par le Commerce pour des clients chinois selon la publication des dossiers par le House Foreign Affairs Committee (période déc.2025–mai2026).",
-      "comparison": "Demandes totales sur la période : ~3,4 M d’unités demandées (taux d’approbation ≈ 25,9%), d’après les documents publics du comité. Source primaire du delta : dossier de comité et communiqués.",
-      "stakes": "Montre l’échelle effective des autorisations face aux demandes — donne une métrique concrète du risque d’accès de la Chine aux GPUs avancés et alimente débats sur durcissement des contrôles.",
-      "url": "https://www.aljazeera.com/economy/2026/11/19/us-signed-off-on-sales-of-nearly-900000-ai-chips-to-china-in-six-months"
+      "label": "DGA — commande KNDS, 12 nov. 2026",
+      "value": "150 k",
+      "context": "objectif de capacité du site de La Chapelle‑Saint‑Ursin : 150 000 obus de 155 mm/an d’ici 2029 (commande DGA + investissement conjoint).",
+      "comparison": "Capacité 2025 : 60 000 obus/an (site), soit +150 % de capacité programmée entre 2025 et 2029.",
+      "stakes": "Montée en charge industrielle française pour souveraineté munitions ; opportunité fournisseurs d’équipement et de machines critiques.",
+      "url": "https://www.defense.gouv.fr/dga/actualites/obus-155-mm-dga-adresse-knds-ammo-france-double-commande"
     },
     {
-      "label": "NVIDIA — NT 10‑Q déposé (04 déc. 2026)",
-      "value": "5 jours",
-      "context": "Form 12b‑25 (NT 10‑Q) soumis le 4 déc.2026 : notification de retard autorisant jusqu’au 9 déc.2026 pour déposer la 10‑Q du trimestre clos le 25 oct.2026.",
-      "comparison": "Première notification de dépôt tardif de Nvidia depuis 2006 (≈20 ans), ce qui marque une rupture de discipline de reporting pour le groupe.",
-      "stakes": "Signale un défaut de gouvernance et des faiblesses de contrôle interne au cœur d’un fournisseur stratégique ; impact sur confiance des investisseurs, due diligence clients et surveillance réglementaire.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000095/q3fy27nt10-q.htm"
-    },
-    {
-      "label": "Entreprises tech appelant à PQC (communiqué, 2–3 déc.2026)",
-      "value": "8 entreprises",
-      "context": "OpenAI, Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft et Oracle ont soutenu l’avertissement gouvernemental et appelé à accélérer la migration vers la cryptographie post‑quantique (annonce publique début décembre 2026).",
-      "comparison": "2 agences gouvernementales (NSA + CISA) avaient publié un avis officiel le 2 déc.2026 ; le soutien industriel réunit 8 grands acteurs, montrant une coordination inédite (8 vs 2).",
-      "stakes": "Rassemblement industriel-gouvernemental rare : crée une pression opérationnelle immédiate pour les opérateurs de services, banques et clouds, et accélère la feuille de route technique et budgétaire vers la PQC.",
-      "url": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf"
+      "label": "Dépenses mondiales cloud infra, T1 2026",
+      "value": "$129B",
+      "context": "Dépenses globales en services d’infrastructure cloud pour le trimestre clos 31 mars 2026 (Synergy/Statista estimate).",
+      "comparison": "+35 % vs T1 2025 (128.6–129 B$ estimate, croissance annuelle Q1 2026).",
+      "stakes": "Croissance alimentée par besoins IA ; renforce l’importance stratégique des hyperscalers et motive régulation/duopole cloud en Europe.",
+      "url": "https://www.statista.com/chart/18819/worldwide-market-share-of-leading-cloud-infrastructure-service-providers/"
     }
   ],
   "reading_room": [
     {
-      "title": "How Jensen Huang Built the Backdoor Route That Keeps Beijing in the AI Race",
-      "source": "The Wall Street Journal (15 Nov 2026)",
-      "why_read": "Enquête longue et documentée (relevés d’exportations, entretiens, archives) qui retrace comment des réseaux commerciaux et centraux de données en Asie du Sud‑Est ont permis l’accès à des GPUs avancés. Lecture indispensable pour comprendre les vulnérabilités pratiques des chaînes d’approvisionnement matérielles et les implications politico‑stratégiques pour les contrôles d’export.",
-      "url": "https://www.wsj.com/tech/jensen-huang-backdoor-ai-data-centers-a5e4499d"
+      "title": "STMicro to buy Portugal's PICadvanced",
+      "source": "Reuters / MarketScreener",
+      "why_read": "Acquisition ciblée sur la photonique intégrée : enquête courte mais utile pour comprendre comment un grand fondeur européen renforce ses briques de design et prototypage optique afin d’alimenter l’explosion des besoins d’E/S optiques pour IA. Lecture utile pour suivre l’intégration design→industrialisation en Europe et repérer fournisseurs stratégiques.",
+      "url": "https://uk.marketscreener.com/news/stmicro-to-buy-portugal-s-picadvanced-to-bolster-silicon-photonics-for-ai-ce7851ddd88ffe21"
     }
   ],
   "editorial": {
-    "title": "Le virage sécurité‑géoéconomique de l’IA",
-    "text": "Analyse : la semaine montre que l’IA n’est plus qu’un enjeu technologique — elle est un multiplicateur stratégique qui articule cryptographie, chaînes d’approvisionnement et contre‑espionnage. Atténuer ces risques exige de lier conformité financière, contrôles d’export et résilience industrielle : sanctions ciblées et audits supply‑chain devront s’accompagner d’un plan d’investissement public‑privé pour migrer massivement vers la cryptographie post‑quantique et réduire la dépendance aux fournisseurs isolés."
+    "title": "Régulation, sécurité et course industrielle : nouveau triptyque",
+    "text": "La décision de Bruxelles, les alertes agences‑IA et la réaction des acteurs (guardrails techniques, acquisitions industrielles) dessinent un paysage où régulation, cybersécurité et capacité industrielle convergent. Pour l’Europe l’enjeu est double : limiter le verrouillage des plateformes cloud tout en protégeant l’intégrité des chaînes critiques et en renforçant l’appareil productif pour réduire la dépendance. Les politiques publiques doivent articuler obligations concurrentielles, exigences de robustesse cyber et plans industriels ciblés."
   },
   "news": [
     {
-      "title": "Nvidia face au Congrès et enquête DOJ",
-      "category": "géopolitique / supply chain",
-      "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634"
+      "title": "UE désigne AWS et Azure comme gatekeepers",
+      "category": "régulation/tech",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en?prefLang=bg"
     },
     {
-      "title": "IA : failles cryptographiques et alerte NSA",
-      "category": "cybersécurité / IA",
-      "url": "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/"
+      "title": "Anthropic bannit l'usage de Claude pour la",
+      "category": "sécurité/IA",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
     },
     {
-      "title": "UE : poursuites possibles contre OpenAI et Anthropic",
-      "category": "régulation / IA",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+      "title": "NSA : acteurs étrangers ciblent les firmes d'IA",
+      "category": "cybersécurité/intel",
+      "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df"
     }
   ],
   "readings": [
     {
-      "title": "How Jensen Huang Built the Backdoor Route That",
-      "source": "The Wall Street Journal (15 Nov 2026)",
-      "url": "https://www.wsj.com/tech/jensen-huang-backdoor-ai-data-centers-a5e4499d"
+      "title": "STMicro to buy Portugal's PICadvanced",
+      "source": "Reuters / MarketScreener",
+      "url": "https://uk.marketscreener.com/news/stmicro-to-buy-portugal-s-picadvanced-to-bolster-silicon-photonics-for-ai-ce7851ddd88ffe21"
     }
   ],
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "edition": "THE SIGNAL"
 }
