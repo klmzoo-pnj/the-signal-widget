@@ -1,93 +1,108 @@
 {
   "critical": [
     {
-      "title": "UE désigne AWS et Azure comme gatekeepers",
-      "category": "régulation/tech",
-      "summary": "Le 8 décembre 2026 la Commission européenne a officiellement désigné Amazon Web Services (AWS) et Microsoft Azure comme «gatekeepers» sous le Digital Markets Act. Les services cloud ont six mois pour se conformer aux nouvelles obligations. Impact : impose des contraintes opérationnelles et d’interopérabilité aux deux hyperscalers, ouvre la porte à des remèdes pour réduire le verrouillage et change les risques réglementaires pour les fournisseurs cloud et leurs clients en Europe.",
-      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en?prefLang=bg"
+      "title": "MATCH Act menace ASML",
+      "category": "industrie / supply chain",
+      "summary": "Fait (9 déc. 2026) : le ministre néerlandais du Commerce Sjoerd Sjoerdsma s’est rendu à Washington pour s’opposer au MATCH Act, un projet de loi américain qui pourrait autoriser des restrictions d’exportation sur des équipements de production de puces. Contexte : ASML est un maillon critique de la chaîne mondiale des semiconducteurs. Signal : une adoption du texte fragiliserait ventes et maintenance vers la Chine et accentuerait les tensions transatlantiques sur les contrôles d’export.",
+      "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
     },
     {
-      "title": "Anthropic bannit l'usage de Claude pour la cryptanalyse",
-      "category": "sécurité/IA",
-      "summary": "Anthropic a mis à jour sa politique le 8 décembre 2026 pour interdire l’usage de ses modèles Claude afin de développer ou améliorer des méthodes visant à casser des schémas de chiffrement courants ou leurs remplacements post‑quantum. Contexte : suite à des découvertes signalées par OpenAI/Anthropic et des alertes des agences US. Signal : accélère la gouvernance d’accès aux modèles et oblige entreprises et autorités à revoir la gestion des recherches sensibles en IA.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      "title": "IA : obligations UE applicables",
+      "category": "IA / régulation",
+      "summary": "Fait (application partielle depuis 2 déc. 2026) : la révision dite « Digital Omnibus on AI » (Reg. (EU) 2026/1744) rend exécutoires plusieurs obligations (marquage machine-readable, interdictions ciblées comme les « nudification apps »). Contexte : l’OMNIBUS adapte les échéances du texte initial et active des interdictions immédiates pour générateurs de contenu. Signal : les fournisseurs de modèles génératifs doivent intégrer de nouvelles preuves de conformité et traceabilité rapidement.",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=12"
     },
     {
-      "title": "NSA : acteurs étrangers ciblent les firmes d'IA",
-      "category": "cybersécurité/intel",
-      "summary": "Le 8 décembre 2026 la Financial Times rapporte que la NSA affirme que des acteurs étrangers «ciblent activement» les principaux laboratoires d'IA (modèles, recherches, personnels) et coopère désormais avec eux pour se défendre. Contexte : déclaration publique après les alertes liées à des recherches sur la cryptographie. Signal : renforce la logique de protection conjointe public‑privé et augmente le risque opérationnel et d’espionnage industriel pour les entreprises IA.",
-      "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df"
-    },
-    {
-      "title": "STMicro achète PICadvanced pour photonique",
-      "category": "industrie/chaînes",
-      "summary": "Le 3 décembre 2026 STMicroelectronics a conclu l’acquisition de la société portugaise PICadvanced afin de renforcer ses capacités de conception et de test en photonique intégrée. Contexte : pression croissante sur les interconnexions optiques des data centers liés à l’IA. Signal : renforce la filière européenne de silicon‑photonics, améliore l’intégration design‑industrialisation de ST et accélère la compétition sur les liaisons optiques pour charges IA.",
-      "url": "https://uk.marketscreener.com/news/stmicro-to-buy-portugal-s-picadvanced-to-bolster-silicon-photonics-for-ai-ce7851ddd88ffe21"
+      "title": "Cryptographie : appel agences et industriels",
+      "category": "cybersécurité",
+      "summary": "Fait (3 déc. 2026) : la NSA, l’Office of the National Cyber Director et plusieurs grands acteurs de l’IA ont appelé à accélérer la migration vers des standards cryptographiques renforcés, évoquant un horizon de protection renforcée pour infrastructures critiques d’ici 2031. Contexte : des découvertes récentes liées à l’IA ont ravivé le risque de collecte pour déchiffrement futur. Signal : coûts majeurs et calendrier contraint pour banques, opérateurs critiques et éditeurs cloud.",
+      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
     }
   ],
-  "radar": [],
+  "radar": [
+    {
+      "title": "Royaume‑Uni : attribution probable à l’Iran (cyber)",
+      "category": "cybersécurité / renseignement",
+      "summary": "Fait (9 déc. 2026) : le gouvernement britannique a déclaré que des acteurs d’État iraniens sont « hautement probables » pour une cyberopération de juillet ayant perturbé une entreprise britannique. Contexte : déclaration publique du ministre de la Sécurité et rappel des discours récents du chef du renseignement extérieur sur l’accélération des menaces AI‑assistées. Le signal : renforce la probabilité d’une réponse coordonnée OTAN/UK, accroît la pression sur la coopération en attribution et sur les mesures actives de défense.",
+      "url": "https://apnews.com/article/d3736dc2bf531bc01a14fe0e0acd2c47"
+    },
+    {
+      "title": "NATO : le partage de données bute sur la politique",
+      "category": "défense / multilatéral",
+      "summary": "Fait (8 déc. 2026) : analyse et témoignages publics montrent que le principal obstacle au déploiement du nouveau système de partage de données de l’OTAN n’est pas technique mais politique (délimitations de droit, déclassification, confiance). Contexte : projet clé pour l’interopérabilité face aux menaces hybrides et AI. Le signal : retard politique dans l’échange de données sensibles créera des goulets d’étranglement pour réponses conjointes et opérations coordonnées, et rend prioritaire la gouvernance des flux.",
+      "url": "https://apnews.com/article/russia-nato-baltics-data-us-army-estonia-f4ea9e97788400cb38f37af7498097dc"
+    }
+  ],
   "intelligence": [
     {
-      "title": "De Riga à Varsovie : réseaux industriels SBU",
-      "category": "renseignement/defense",
-      "summary": "Intelligence Online (07.12.2026) retrace la piste industrielle liée aux drones navals Sargan‑3000 employés contre des navires russes en Libye, identifiant un fabricant aux liaisons avec le SBU et des connexions européennes surveillées par plusieurs services. Contexte : usage opérationnel récent de Sargan‑3000 et saisie d’un exemplaire en mer. Signal : révèle des chaînes de sous‑traitance transnationales et des vulnérabilités d’approvisionnement exploitables par les services.",
-      "url": "https://www.intelligenceonline.com/europe-russia/2026/12/07/from-riga-to-warsaw-the-sbu-s-industrial-networks-behind-the-naval-drone-strikes-in-libya%2C110946166-art"
+      "title": "Thaw in French foreign and military intelligence relations",
+      "category": "renseignement",
+      "summary": "Fait (10 déc. 2026) : Intelligence Online signale un apaisement entre renseignement extérieur (DGSE) et renseignement militaire (DRM), illustré par des nominations croisées et une harmonisation des pratiques opérationnelles. Contexte : la recomposition des directions après 2025–2026 renforçait jusqu’ici les frictions institutionnelles. Le signal : meilleure coordination opérationnelle et partage d’expertise technique (cyber/EMO) — impact direct sur posture stratégique et priorités industrielles de souveraineté.",
+      "url": "https://www.intelligenceonline.com/region/europe"
     }
   ],
   "data_points": [
     {
-      "label": "DGA — commande KNDS, 12 nov. 2026",
-      "value": "150 k",
-      "context": "objectif de capacité du site de La Chapelle‑Saint‑Ursin : 150 000 obus de 155 mm/an d’ici 2029 (commande DGA + investissement conjoint).",
-      "comparison": "Capacité 2025 : 60 000 obus/an (site), soit +150 % de capacité programmée entre 2025 et 2029.",
-      "stakes": "Montée en charge industrielle française pour souveraineté munitions ; opportunité fournisseurs d’équipement et de machines critiques.",
-      "url": "https://www.defense.gouv.fr/dga/actualites/obus-155-mm-dga-adresse-knds-ammo-france-double-commande"
+      "label": "ASML — part Chine des net system sales, T3 2026",
+      "value": "23%",
+      "context": "Part des « net system sales » expédiées en Chine, trimestre clos 27/09/2026 (ASML Q3 presentation slides).",
+      "comparison": "En T2 2026 la part était 14% selon les mêmes slides (augmentation QoQ de 14 points).",
+      "stakes": "Mesure l’exposition commerciale d’ASML à la Chine et explique la sensibilité politique néerlandaise face au MATCH Act.",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm"
     },
     {
-      "label": "Dépenses mondiales cloud infra, T1 2026",
-      "value": "$129B",
-      "context": "Dépenses globales en services d’infrastructure cloud pour le trimestre clos 31 mars 2026 (Synergy/Statista estimate).",
-      "comparison": "+35 % vs T1 2025 (128.6–129 B$ estimate, croissance annuelle Q1 2026).",
-      "stakes": "Croissance alimentée par besoins IA ; renforce l’importance stratégique des hyperscalers et motive régulation/duopole cloud en Europe.",
-      "url": "https://www.statista.com/chart/18819/worldwide-market-share-of-leading-cloud-infrastructure-service-providers/"
+      "label": "Cible upgrade cryptographie (annonce fédérale)",
+      "value": "2031",
+      "context": "Date-cible proposée pour migration vers standards post‑quantum pour infrastructures critiques (annonce conjointe, 3 déc. 2026).",
+      "comparison": "Cloudflare avait évoqué 2029 pour certains déploiements ; l’appel fédéral généralise l’exigence jusqu’en 2031 pour opérateurs critiques (AP, 3 déc. 2026).",
+      "stakes": "Donne un horizon réglementaire contraignant ; implications budgétaires et opérationnelles pour banques, fournisseurs cloud et infrastructures nationales.",
+      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+    },
+    {
+      "label": "Photonis Defense / Exosens — BiNOD IDIQ (attribué mars 2026)",
+      "value": "352,6 M$",
+      "context": "Part d’Exosens (Photonis Defense) sur le contrat‑cadre IDIQ BiNOD ; commande initiale LRIP de 1 600 systèmes annoncée (27 août 2026 article OpexNews).",
+      "comparison": "L’IDIQ totalise ~1,3 G$ ; L3Harris et Elbit ont obtenu des parts de 466 M$ et 450,6 M$ respectivement ; Photonis complète le trio avec 352,6 M$.",
+      "stakes": "Confirme la montée d’un acteur BITD européen aux États‑Unis et illustre la logique d’implantation industrielle locale exigée par les donneurs d’ordre US.",
+      "url": "https://opexnews.fr/exosens-photonis-defense-contrat-binod-us-army/"
     }
   ],
   "reading_room": [
     {
-      "title": "STMicro to buy Portugal's PICadvanced",
-      "source": "Reuters / MarketScreener",
-      "why_read": "Acquisition ciblée sur la photonique intégrée : enquête courte mais utile pour comprendre comment un grand fondeur européen renforce ses briques de design et prototypage optique afin d’alimenter l’explosion des besoins d’E/S optiques pour IA. Lecture utile pour suivre l’intégration design→industrialisation en Europe et repérer fournisseurs stratégiques.",
-      "url": "https://uk.marketscreener.com/news/stmicro-to-buy-portugal-s-picadvanced-to-bolster-silicon-photonics-for-ai-ce7851ddd88ffe21"
+      "title": "‘The Code Is Already Copied Everywhere’: The AI Hacking Tool Causing Havoc Around the World",
+      "source": "404 Media (Joseph Cox)",
+      "why_read": "Enquête du 23 nov. 2026 sur ARTEX, un framework agentique d’attaque automatisée : décrit la manière dont des outils multi‑agents liées à des LLM accélèrent la chaîne d’intrusion et la diffusion de code. Lecture essentielle pour comprendre le passage à l’échelle des attaques AI‑assistées et l’urgence opérationnelle pour équipes SOC et décideurs politiques.",
+      "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
     }
   ],
   "editorial": {
-    "title": "Régulation, sécurité et course industrielle : nouveau triptyque",
-    "text": "La décision de Bruxelles, les alertes agences‑IA et la réaction des acteurs (guardrails techniques, acquisitions industrielles) dessinent un paysage où régulation, cybersécurité et capacité industrielle convergent. Pour l’Europe l’enjeu est double : limiter le verrouillage des plateformes cloud tout en protégeant l’intégrité des chaînes critiques et en renforçant l’appareil productif pour réduire la dépendance. Les politiques publiques doivent articuler obligations concurrentielles, exigences de robustesse cyber et plans industriels ciblés."
+    "title": "Sécurité, souveraineté et règles : triage stratégique",
+    "text": "La conjonction actuelle — pression américaine pour contrôler les exportations de machines (MATCH Act), la forte exposition d’ASML à la Chine, l’entrée en vigueur de nouvelles obligations européennes pour l’IA et l’alerte sur la cryptographie — dessine un dilemme stratégique. L’Europe doit simultanément défendre sa BITD, harmoniser ses règles d’accès au marché et accélérer investissements en cyber/crypto pour préserver autonomie industrielle sans sacrifier les partenariats transatlantiques."
   },
   "news": [
     {
-      "title": "UE désigne AWS et Azure comme gatekeepers",
-      "category": "régulation/tech",
-      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en?prefLang=bg"
+      "title": "MATCH Act menace ASML",
+      "category": "industrie / supply chain",
+      "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
     },
     {
-      "title": "Anthropic bannit l'usage de Claude pour la",
-      "category": "sécurité/IA",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      "title": "IA : obligations UE applicables",
+      "category": "IA / régulation",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=12"
     },
     {
-      "title": "NSA : acteurs étrangers ciblent les firmes d'IA",
-      "category": "cybersécurité/intel",
-      "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df"
+      "title": "Cryptographie : appel agences et industriels",
+      "category": "cybersécurité",
+      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
     }
   ],
   "readings": [
     {
-      "title": "STMicro to buy Portugal's PICadvanced",
-      "source": "Reuters / MarketScreener",
-      "url": "https://uk.marketscreener.com/news/stmicro-to-buy-portugal-s-picadvanced-to-bolster-silicon-photonics-for-ai-ce7851ddd88ffe21"
+      "title": "‘The Code Is Already Copied Everywhere’: The AI",
+      "source": "404 Media (Joseph Cox)",
+      "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
     }
   ],
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "edition": "THE SIGNAL"
 }
