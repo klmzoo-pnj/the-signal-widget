@@ -1,108 +1,122 @@
 {
   "critical": [
     {
-      "title": "MATCH Act menace ASML",
-      "category": "industrie / supply chain",
-      "summary": "Fait (9 déc. 2026) : le ministre néerlandais du Commerce Sjoerd Sjoerdsma s’est rendu à Washington pour s’opposer au MATCH Act, un projet de loi américain qui pourrait autoriser des restrictions d’exportation sur des équipements de production de puces. Contexte : ASML est un maillon critique de la chaîne mondiale des semiconducteurs. Signal : une adoption du texte fragiliserait ventes et maintenance vers la Chine et accentuerait les tensions transatlantiques sur les contrôles d’export.",
-      "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
+      "title": "Superseding indictment sur détournement Nvidia",
+      "category": "renseignement",
+      "summary": "8 décembre 2026 — Le département de Justice (SDNY) a rendu public un acte d’accusation visant Shuwei “Sam” Shao et d’autres pour avoir orchestré la commande et le détournement de serveurs intégrant des GPUs Nvidia vers la Chine (schéma lié à Megaspeed). L’accusation évoque un schéma évalué à ~2,5 Md$ ; signal majeur pour export‑controls, compliance des fournisseurs et risques de chaîne d’approvisionnement.",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
     },
     {
-      "title": "IA : obligations UE applicables",
-      "category": "IA / régulation",
-      "summary": "Fait (application partielle depuis 2 déc. 2026) : la révision dite « Digital Omnibus on AI » (Reg. (EU) 2026/1744) rend exécutoires plusieurs obligations (marquage machine-readable, interdictions ciblées comme les « nudification apps »). Contexte : l’OMNIBUS adapte les échéances du texte initial et active des interdictions immédiates pour générateurs de contenu. Signal : les fournisseurs de modèles génératifs doivent intégrer de nouvelles preuves de conformité et traceabilité rapidement.",
-      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=12"
+      "title": "ASML alerte sur contrôles d'export vers la Chine",
+      "category": "industrie",
+      "summary": "9 décembre 2026 — ASML a publiquement mis en garde contre les « conséquences non souhaitées » d’un projet de loi américain (MATCH Act) qui élargirait les contrôles à des équipements DUV encore vendables en Chine. Le groupe rappelle que la Chine représente une part significative de son chiffre d’affaires et avertit que des restrictions unilatérales attiseraient tensions alliées et risques de rupture pour la filière semi‑conducteurs.",
+      "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
     },
     {
-      "title": "Cryptographie : appel agences et industriels",
-      "category": "cybersécurité",
-      "summary": "Fait (3 déc. 2026) : la NSA, l’Office of the National Cyber Director et plusieurs grands acteurs de l’IA ont appelé à accélérer la migration vers des standards cryptographiques renforcés, évoquant un horizon de protection renforcée pour infrastructures critiques d’ici 2031. Contexte : des découvertes récentes liées à l’IA ont ravivé le risque de collecte pour déchiffrement futur. Signal : coûts majeurs et calendrier contraint pour banques, opérateurs critiques et éditeurs cloud.",
-      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+      "title": "La Fed relève les taux, annonce d'autres hausses",
+      "category": "macro/marchés",
+      "summary": "9 décembre 2026 — Le FOMC a augmenté la fourchette cible des fed funds à 4,00–4,25% (+25 pb) et a publié un « dot‑plot » pointant des hausses supplémentaires en 2027. Décision unanime qui resserre la politique monétaire. Conséquence : renchérissement du coût du capital pour entreprises techno et start‑up, pression sur valorisations et nouvelles contraintes pour financement d’investissements lourds en datacenters et IA.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "title": "Nvidia dépose son 10‑Q : contrôles faibles et risques",
+      "category": "technologie",
+      "summary": "9 décembre 2026 — NVIDIA a finalement déposé son Form 10‑Q (clôture 25/10/2026) et reconnaît des « material weaknesses » dans ses contrôles internes ; le document mentionne aussi des revues en cours sur la conformité export (Taiwan/US) et l’impact potentiel sur ventes publiques/contractuelles. Signal structurel pour la gouvernance du leader des GPU : risques réglementaires, coût de conformité et incertitude sur relations clients étatiques.",
+      "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     }
   ],
   "radar": [
     {
-      "title": "Royaume‑Uni : attribution probable à l’Iran (cyber)",
-      "category": "cybersécurité / renseignement",
-      "summary": "Fait (9 déc. 2026) : le gouvernement britannique a déclaré que des acteurs d’État iraniens sont « hautement probables » pour une cyberopération de juillet ayant perturbé une entreprise britannique. Contexte : déclaration publique du ministre de la Sécurité et rappel des discours récents du chef du renseignement extérieur sur l’accélération des menaces AI‑assistées. Le signal : renforce la probabilité d’une réponse coordonnée OTAN/UK, accroît la pression sur la coopération en attribution et sur les mesures actives de défense.",
-      "url": "https://apnews.com/article/d3736dc2bf531bc01a14fe0e0acd2c47"
+      "title": "Trump dit vouloir prolonger la trêve commerciale",
+      "category": "géopolitique",
+      "summary": "10–11 décembre 2026 — Le président Trump a affirmé que Washington et Pékin prolongeraient la « trêve » commerciale censée expirer le 10 janvier 2027 ; Pékin n’a pas confirmé publiquement l’extension. Contexte : calendrier diplomatique (G20) et pression pour apaiser tensions tarifaires. Signal : une prolongation, même informelle, réduirait temporairement le risque d’escalade commerciale et pourrait ralentir l’adoption immédiate de nouvelles sanctions technologiques, à suivre.",
+      "url": "https://apnews.com/article/c394aae6a241168badf116362542fccc"
     },
     {
-      "title": "NATO : le partage de données bute sur la politique",
-      "category": "défense / multilatéral",
-      "summary": "Fait (8 déc. 2026) : analyse et témoignages publics montrent que le principal obstacle au déploiement du nouveau système de partage de données de l’OTAN n’est pas technique mais politique (délimitations de droit, déclassification, confiance). Contexte : projet clé pour l’interopérabilité face aux menaces hybrides et AI. Le signal : retard politique dans l’échange de données sensibles créera des goulets d’étranglement pour réponses conjointes et opérations coordonnées, et rend prioritaire la gouvernance des flux.",
-      "url": "https://apnews.com/article/russia-nato-baltics-data-us-army-estonia-f4ea9e97788400cb38f37af7498097dc"
+      "title": "Cyber : agences d’État fragilisées, financements coupés",
+      "category": "cybersécurité",
+      "summary": "11 décembre 2026 — Enquête AP : plusieurs agences d’État américaines subissent des cyberattaques récurrentes et ont récemment perdu des financements/public grants dédiés à la sécurisation web. Contexte : hausse des attaques contre services publics et réaffectation budgétaire. Signal stratégique : augmentation rapide des besoins d’externalisation sécuritaire et opportunité commerciale pour fournisseurs de sécurité, mais risque opérationnel accru pour services publics et sous‑maillons critiques des supply chains.",
+      "url": "https://apnews.com/article/e8eeb570a6fc22d015c21898e498d609"
     }
   ],
   "intelligence": [
     {
-      "title": "Thaw in French foreign and military intelligence relations",
+      "title": "Sargan‑3000 : réseaux industriels du SBU",
       "category": "renseignement",
-      "summary": "Fait (10 déc. 2026) : Intelligence Online signale un apaisement entre renseignement extérieur (DGSE) et renseignement militaire (DRM), illustré par des nominations croisées et une harmonisation des pratiques opérationnelles. Contexte : la recomposition des directions après 2025–2026 renforçait jusqu’ici les frictions institutionnelles. Le signal : meilleure coordination opérationnelle et partage d’expertise technique (cyber/EMO) — impact direct sur posture stratégique et priorités industrielles de souveraineté.",
-      "url": "https://www.intelligenceonline.com/region/europe"
+      "summary": "07 décembre 2026 — Intelligence Online retrace les circuits industriels ayant permis l’emploi massif de drones navals « Sargan‑3000 » contre des navires russes en Libye et identifie des ramifications vers des prestataires européens liés au SBU ukrainien. Contexte : militarisation rapide de véhicules navals sans fil et usage asymétrique en Méditerranée. Signal : exposé des chaînes industrielles et des transferts technologiques implicites — enjeu pour contre‑intelligence des fournisseurs et contrôles d’exportation en Europe.",
+      "url": "https://www.intelligenceonline.fr/region/europe"
     }
   ],
   "data_points": [
     {
-      "label": "ASML — part Chine des net system sales, T3 2026",
-      "value": "23%",
-      "context": "Part des « net system sales » expédiées en Chine, trimestre clos 27/09/2026 (ASML Q3 presentation slides).",
-      "comparison": "En T2 2026 la part était 14% selon les mêmes slides (augmentation QoQ de 14 points).",
-      "stakes": "Mesure l’exposition commerciale d’ASML à la Chine et explique la sensibilité politique néerlandaise face au MATCH Act.",
-      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm"
+      "label": "Valeur détournée alléguée (SDNY, 8 déc 2026)",
+      "value": "≈ $2.5 B",
+      "context": "Montant évoqué dans l’acte d’accusation SDNY du 8 déc. 2026 pour serveurs intégrant GPUs Nvidia supposément détournés vers la Chine.",
+      "comparison": "vs $160 M saisi/visé lors d’une opération DOJ rapportée en déc. 2025 (procès SDTX).",
+      "stakes": "Montre l’échelle industrielle des circuits de contournement et justifie un renforcement des contrôles d’export et de la conformité des distributeurs.",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
     },
     {
-      "label": "Cible upgrade cryptographie (annonce fédérale)",
-      "value": "2031",
-      "context": "Date-cible proposée pour migration vers standards post‑quantum pour infrastructures critiques (annonce conjointe, 3 déc. 2026).",
-      "comparison": "Cloudflare avait évoqué 2029 pour certains déploiements ; l’appel fédéral généralise l’exigence jusqu’en 2031 pour opérateurs critiques (AP, 3 déc. 2026).",
-      "stakes": "Donne un horizon réglementaire contraignant ; implications budgétaires et opérationnelles pour banques, fournisseurs cloud et infrastructures nationales.",
-      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+      "label": "Objectif fed funds (FOMC, 9 déc 2026)",
+      "value": "4,00–4,25%",
+      "context": "Fourchette cible décidée par le FOMC le 9 décembre 2026 (communiqué officiel Fed).",
+      "comparison": "↑25 pb vs 3,75–4,00% (réunion précédente - oct. 2026, et résumés de presse Reuters/Fed).",
+      "stakes": "Durcit le coût du capital : impact direct sur valorisations tech, coût de la dette pour datacenters/IA et pression sur marchés VC/IPO.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "label": "Photonis Defense / Exosens — BiNOD IDIQ (attribué mars 2026)",
-      "value": "352,6 M$",
-      "context": "Part d’Exosens (Photonis Defense) sur le contrat‑cadre IDIQ BiNOD ; commande initiale LRIP de 1 600 systèmes annoncée (27 août 2026 article OpexNews).",
-      "comparison": "L’IDIQ totalise ~1,3 G$ ; L3Harris et Elbit ont obtenu des parts de 466 M$ et 450,6 M$ respectivement ; Photonis complète le trio avec 352,6 M$.",
-      "stakes": "Confirme la montée d’un acteur BITD européen aux États‑Unis et illustre la logique d’implantation industrielle locale exigée par les donneurs d’ordre US.",
-      "url": "https://opexnews.fr/exosens-photonis-defense-contrat-binod-us-army/"
+      "label": "NVIDIA CA T3 FY27 (déposé 9 déc 2026)",
+      "value": "115,8 Md$",
+      "context": "Chiffre d’affaires pour le trimestre clos le 25 oct. 2026, déclaré dans le Form 10‑Q accepté par la SEC le 9 déc. 2026.",
+      "comparison": "+103% vs 57,0 Md$ au même trimestre l’an précédent (valeurs comparatives dans le 10‑Q).",
+      "stakes": "Confirme l’ampleur commerciale d’NVIDIA malgré risques de conformité ; expose l’économie d’échelle mais amplifie l’enjeu des contrôles d’export et de gouvernance.",
+      "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "label": "Part CA ASML en Chine (2026)",
+      "value": "≈ 20%",
+      "context": "Estimation publique (Q3/2026 reporting & commentaires) : la Chine représenterait environ un cinquième des ventes d’ASML en 2026.",
+      "comparison": "vs ~36% rapporté pour 2024 (part historique) ; recul attribué aux contrôles et restrictions d’exportation.",
+      "stakes": "Un cinquième du CA à risque rend ASML et la chaîne d’outils semi‑conducteurs sensibles à toute harmonisation de contrôles entre États‑Unis et alliés.",
+      "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
     }
   ],
   "reading_room": [
     {
-      "title": "‘The Code Is Already Copied Everywhere’: The AI Hacking Tool Causing Havoc Around the World",
-      "source": "404 Media (Joseph Cox)",
-      "why_read": "Enquête du 23 nov. 2026 sur ARTEX, un framework agentique d’attaque automatisée : décrit la manière dont des outils multi‑agents liées à des LLM accélèrent la chaîne d’intrusion et la diffusion de code. Lecture essentielle pour comprendre le passage à l’échelle des attaques AI‑assistées et l’urgence opérationnelle pour équipes SOC et décideurs politiques.",
-      "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
+      "title": "De Riga à Varsovie, les réseaux industriels du SBU",
+      "source": "Intelligence Online",
+      "why_read": "Enquête récente (07/12/2026) qui recoupe opérations de drones navals Sargan‑3000 et remonte des filières industrielles européennes liées au SBU : utile pour comprendre comment composants et savoir‑faire circulent entre acteurs civils et militaires, et pour anticiper vulnérabilités des chaînes d’approvisionnement défense en Europe.",
+      "url": "https://www.intelligenceonline.fr/region/europe"
     }
   ],
   "editorial": {
-    "title": "Sécurité, souveraineté et règles : triage stratégique",
-    "text": "La conjonction actuelle — pression américaine pour contrôler les exportations de machines (MATCH Act), la forte exposition d’ASML à la Chine, l’entrée en vigueur de nouvelles obligations européennes pour l’IA et l’alerte sur la cryptographie — dessine un dilemme stratégique. L’Europe doit simultanément défendre sa BITD, harmoniser ses règles d’accès au marché et accélérer investissements en cyber/crypto pour préserver autonomie industrielle sans sacrifier les partenariats transatlantiques."
+    "title": "Souveraineté industrielle et contrôles : une urgence coordonnée",
+    "text": "La vague d’incidents — détournements de serveurs, auditions parlementaires, projets de contrôle d’export — dessine un même constat : les outils d’IA sont à la fois leviers industriels et vecteurs de risque stratégique. L’urgence n’est pas seulement punitive mais industrielle : harmoniser procédures d’export, traçabilité matérielle et renforcement de la BITD européenne, afin de préserver l’accès au marché sans céder la maîtrise technologique ni fragiliser l’écosystème des fournisseurs."
   },
   "news": [
     {
-      "title": "MATCH Act menace ASML",
-      "category": "industrie / supply chain",
-      "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
+      "title": "Superseding indictment sur détournement Nvidia",
+      "category": "renseignement",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
     },
     {
-      "title": "IA : obligations UE applicables",
-      "category": "IA / régulation",
-      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf#page=12"
+      "title": "ASML alerte sur contrôles d'export vers la Chine",
+      "category": "industrie",
+      "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
     },
     {
-      "title": "Cryptographie : appel agences et industriels",
-      "category": "cybersécurité",
-      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+      "title": "La Fed relève les taux, annonce d'autres hausses",
+      "category": "macro/marchés",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
   "readings": [
     {
-      "title": "‘The Code Is Already Copied Everywhere’: The AI",
-      "source": "404 Media (Joseph Cox)",
-      "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
+      "title": "De Riga à Varsovie, les réseaux industriels du",
+      "source": "Intelligence Online",
+      "url": "https://www.intelligenceonline.fr/region/europe"
     }
   ],
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "edition": "THE SIGNAL"
 }
